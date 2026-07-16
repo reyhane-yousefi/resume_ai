@@ -1,49 +1,77 @@
+# ==========================
 # Python
+# ==========================
 pycache/
 *.py[cod]
 *$py.class
+*.pyo
+*.pyd
 
+# ==========================
 # Virtual Environment
+# ==========================
 .venv/
 venv/
 env/
 
+# ==========================
 # Environment Variables
+# ==========================
 .env
+*.env
 
-# VS Code
+# ==========================
+# IDE
+# ==========================
 .vscode/
-
-# PyCharm
 .idea/
 
-# macOS
+# ==========================
+# Operating System
+# ==========================
 .DS_Store
-
-# Windows
 Thumbs.db
 
+# ==========================
 # Logs
+# ==========================
 *.log
 
-# Pytest
+# ==========================
+# Testing
+# ==========================
 .pytest_cache/
-
-# Mypy
-.mypy_cache/
-
-# Ruff
-.ruff_cache/
-
-# Coverage
 .coverage
 htmlcov/
 
-# Alembic
-alembic/versions/__pycache__/
+# ==========================
+# Type Checking
+# ==========================
+.mypy_cache/
 
-# Uploads
+# ==========================
+# Lint
+# ==========================
+.ruff_cache/
+
+# ==========================
+# Alembic
+# ==========================
+alembic/versions/__pycache__/
+alembic/__pycache__/
+
+# ==========================
+# Python Bytecode
+# ==========================
+*.pyc
+
+# ==========================
+# Uploaded Files
+# ==========================
 uploads/
 
-# Temporary files
+# ==========================
+# Temporary Files
+# ==========================
 *.tmp
+*.bak
