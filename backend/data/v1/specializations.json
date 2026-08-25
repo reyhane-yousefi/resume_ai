@@ -1,0 +1,175 @@
+[
+    {
+        "id": "python_backend",
+        "role": "backend_developer",
+        "name": "Python Backend Developer",
+        "description": "Backend developer specialized in Python technologies."
+    },
+    {
+        "id": "java_backend",
+        "role": "backend_developer",
+        "name": "Java Backend Developer",
+        "description": "Backend developer specialized in Java technologies."
+    },
+    {
+        "id": "nodejs_backend",
+        "role": "backend_developer",
+        "name": "Node.js Backend Developer",
+        "description": "Backend developer specialized in JavaScript backend technologies."
+    },
+    {
+        "id": "dotnet_backend",
+        "role": "backend_developer",
+        "name": ".NET Backend Developer",
+        "description": "Backend developer specialized in Microsoft .NET ecosystem."
+    },
+    {
+        "id": "react_frontend",
+        "role": "frontend_developer",
+        "name": "React Frontend Developer",
+        "description": "Frontend developer specialized in React ecosystem."
+    },
+    {
+        "id": "angular_frontend",
+        "role": "frontend_developer",
+        "name": "Angular Frontend Developer",
+        "description": "Frontend developer specialized in Angular applications."
+    },
+    {
+        "id": "flutter_mobile",
+        "role": "mobile_developer",
+        "name": "Flutter Mobile Developer",
+        "description": "Mobile developer specialized in Flutter framework."
+    },
+    {
+        "id": "android_developer",
+        "role": "mobile_developer",
+        "name": "Android Developer",
+        "description": "Developer specialized in Android applications."
+    },
+    {
+        "id": "ios_developer",
+        "role": "mobile_developer",
+        "name": "iOS Developer",
+        "description": "Developer specialized in iOS applications."
+    },
+    {
+        "id": "machine_learning_engineering",
+        "role": "machine_learning_engineer",
+        "name": "Machine Learning Engineering",
+        "description": "Building and deploying machine learning systems."
+    },
+    {
+        "id": "deep_learning_specialist",
+        "role": "machine_learning_engineer",
+        "name": "Deep Learning Specialist",
+        "description": "Specialist in neural networks and deep learning."
+    },
+    {
+        "id": "data_analysis",
+        "role": "data_analyst",
+        "name": "Data Analysis",
+        "description": "Analyzing business and operational data."
+    },
+    {
+        "id": "data_engineering",
+        "role": "data_engineer",
+        "name": "Data Engineering",
+        "description": "Building scalable data pipelines."
+    },
+    {
+        "id": "cloud_architecture",
+        "role": "cloud_engineer",
+        "name": "Cloud Architecture",
+        "description": "Designing scalable cloud systems."
+    },
+    {
+        "id": "devops_automation",
+        "role": "devops_engineer",
+        "name": "DevOps Automation",
+        "description": "CI/CD, infrastructure automation and deployment."
+    },
+    {
+        "id": "cyber_security_analysis",
+        "role": "security_engineer",
+        "name": "Cyber Security Analysis",
+        "description": "Security monitoring and vulnerability analysis."
+    },
+    {
+        "id": "embedded_systems",
+        "role": "computer_engineer",
+        "name": "Embedded Systems",
+        "description": "Hardware-software integrated systems."
+    },
+    {
+        "id": "power_systems",
+        "role": "electrical_engineer",
+        "name": "Power Systems Engineering",
+        "description": "Electrical power generation and distribution systems."
+    },
+    {
+        "id": "electronics_design",
+        "role": "electrical_engineer",
+        "name": "Electronics Design",
+        "description": "Electronic circuits and embedded electronics."
+    },
+    {
+        "id": "mechanical_design","role": "mechanical_engineer",
+        "name": "Mechanical Design",
+        "description": "CAD-based mechanical product design."
+    },
+    {
+        "id": "structural_engineering",
+        "role": "civil_engineer",
+        "name": "Structural Engineering",
+        "description": "Design of buildings and structures."
+    },
+    {
+        "id": "digital_marketing",
+        "role": "digital_marketer",
+        "name": "Digital Marketing",
+        "description": "Online advertising, content and growth marketing."
+    },
+    {
+        "id": "seo",
+        "role": "seo_specialist",
+        "name": "SEO Specialist",
+        "description": "Search engine optimization specialization."
+    },
+    {
+        "id": "financial_analysis",
+        "role": "financial_analyst",
+        "name": "Financial Analysis",
+        "description": "Financial modeling and investment analysis."
+    },
+    {
+        "id": "medical_general_practice",
+        "role": "doctor",
+        "name": "General Practice Medicine",
+        "description": "General medical diagnosis and treatment."
+    },
+    {
+        "id": "pharmaceutical_services",
+        "role": "pharmacist",
+        "name": "Pharmaceutical Services",
+        "description": "Medication management and pharmacy operations."
+    },
+    {
+        "id": "product_design",
+        "role": "ui_ux_designer",
+        "name": "Product Design",
+        "description": "Designing digital products and user experiences."
+    },
+    {
+        "id": "visual_design",
+        "role": "graphic_designer",
+        "name": "Visual Design",
+        "description": "Branding and visual communication design."
+    },
+    {
+        "id": "corporate_law",
+        "role": "lawyer",
+        "name": "Corporate Law",
+        "description": "Legal services for companies and organizations."
+    }
+]

@@ -1,10 +1,11 @@
 from datetime import datetime, timedelta, timezone
+from uuid import uuid4
 
 from jose import jwt
 from passlib.context import CryptContext
 
 from app.core.config import settings
-from jose import JWTError, jwt
+
 
 pwd_context = CryptContext(
     schemes=["bcrypt"],
@@ -26,31 +27,85 @@ def verify_password(
     )
 
 
-def create_access_token(data: dict) -> str:
-    to_encode = data.copy()
+def create_access_token(
+    data: dict,
+) -> str:
+    """
+    Create short-lived access token.
+    """
 
-    expire = datetime.now(timezone.utc) + timedelta(
-        minutes=settings.ACCESS_TOKEN_EXPIRE_MINUTES
+    payload = data.copy()
+
+    payload["jti"] = str(uuid4())
+
+    payload["type"] = "access"
+
+    payload["exp"] = (
+        datetime.now(timezone.utc)
+        + timedelta(
+            minutes=settings.ACCESS_TOKEN_EXPIRE_MINUTES,
+        )
     )
 
-    to_encode.update({"exp": expire})
-
     return jwt.encode(
-        to_encode,
+        payload,
         settings.SECRET_KEY,
         algorithm=settings.ALGORITHM,
     )
-from jose import JWTError
 
 
-def verify_access_token(token: str):
-    try:
-        payload = jwt.decode(
-            token,
-            settings.SECRET_KEY,
-            algorithms=[settings.ALGORITHM],
-        )
-        return payload
+def create_refresh_token(
+    data: dict,
+) -> str:
+    """
+    Create long-lived refresh token.
+    """
 
-    except JWTError:
-        return None
+    payload = data.copy()
+
+    payload["jti"] = str(uuid4())
+
+    payload["type"] = "refresh"
+
+    payload["exp"] = (
+        datetime.now(timezone.utc)
+        + timedelta(days=30)
+    )
+
+    return jwt.encode(
+        payload,
+        settings.SECRET_KEY,
+        algorithm=settings.ALGORITHM,
+    )
+
+
+def verify_access_token(
+    token: str,
+) -> dict:
+
+    payload = jwt.decode(
+        token,
+        settings.SECRET_KEY,
+        algorithms=[settings.ALGORITHM],
+    )
+
+    if payload.get("type") != "access":
+        raise ValueError("Invalid access token.")
+
+    return payload
+
+
+def verify_refresh_token(
+    token: str,
+) -> dict:
+
+    payload = jwt.decode(
+        token,
+        settings.SECRET_KEY,
+        algorithms=[settings.ALGORITHM],
+    )
+
+    if payload.get("type") != "refresh":
+        raise ValueError("Invalid refresh token.")
+
+    return payload

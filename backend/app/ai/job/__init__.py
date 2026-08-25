@@ -1,0 +1,1 @@
+from app.ai.job.parser import JobDescriptionParser

@@ -1,0 +1,110 @@
+[
+    {
+        "id": "software_development",
+        "industry": "technology",
+        "name": "Software Development",
+        "description": "Designing, developing and maintaining software applications."
+    },
+    {
+        "id": "artificial_intelligence",
+        "industry": "technology",
+        "name": "Artificial Intelligence",
+        "description": "Machine learning, deep learning and intelligent systems."
+    },
+    {
+        "id": "data_science",
+        "industry": "technology",
+        "name": "Data Science",
+        "description": "Data analysis, statistics, machine learning and data engineering."
+    },
+    {
+        "id": "cloud_devops",
+        "industry": "technology",
+        "name": "Cloud & DevOps",
+        "description": "Cloud infrastructure, automation and deployment operations."
+    },
+    {
+        "id": "cyber_security",
+        "industry": "technology",
+        "name": "Cyber Security",
+        "description": "Security engineering, penetration testing and information security."
+    },
+    {
+        "id": "computer_engineering",
+        "industry": "engineering",
+        "name": "Computer Engineering",
+        "description": "Computer systems, hardware and software engineering."
+    },
+    {
+        "id": "electrical_engineering",
+        "industry": "engineering",
+        "name": "Electrical Engineering",
+        "description": "Electrical systems, electronics and power engineering."
+    },
+    {
+        "id": "mechanical_engineering",
+        "industry": "engineering",
+        "name": "Mechanical Engineering",
+        "description": "Mechanical design, manufacturing and industrial systems."
+    },
+    {
+        "id": "civil_engineering",
+        "industry": "engineering",
+        "name": "Civil Engineering",
+        "description": "Construction, infrastructure and structural engineering."
+    },
+    {
+        "id": "industrial_engineering",
+        "industry": "engineering",
+        "name": "Industrial Engineering",
+        "description": "Optimization, production systems and operations management."
+    },
+    {
+        "id": "marketing",
+        "industry": "marketing_communication",
+        "name": "Marketing",
+        "description": "Digital marketing, branding and market growth."
+    },
+    {
+        "id": "human_resources",
+        "industry": "business_management",
+        "name": "Human Resources",
+        "description": "Recruitment, employee management and organizational development."
+    },
+    {
+        "id": "accounting",
+        "industry": "finance_accounting",
+        "name": "Accounting",
+        "description": "Financial reporting, bookkeeping and accounting systems."
+    },
+    {
+        "id": "medicine",
+        "industry": "healthcare_medical",
+        "name": "Medicine",
+        "description": "Medical diagnosis and patient care."
+    },
+    {
+        "id": "pharmacy",
+        "industry": "healthcare_medical",
+        "name": "Pharmacy",
+        "description": "Medication science and pharmaceutical services."
+    },
+    {
+        "id": "education",
+        "industry": "education_academia",
+        "name": "Education",
+        "description": "Teaching, training and academic instruction."
+    },
+    {
+        "id": "ui_ux_design",
+        "industry": "design_creative",
+        "name": "UI/UX Design",
+        "description": "User interface and user experience design."
+    },
+    {
+        "id": "legal_services",
+        "industry": "legal_compliance",
+        "name": "Legal Services",
+        "description": "Law practice, consulting and compliance."
+    }
+]

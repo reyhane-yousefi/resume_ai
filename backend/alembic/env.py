@@ -5,11 +5,18 @@ from sqlalchemy import create_engine, pool
 
 from app.core.config import settings
 from app.db.base import Base
-from app.models.resume import Resume
 
-# مهم: مدل‌ها باید import شوند تا در metadata ثبت شوند
+# Import all models
 from app.models.user import User
+from app.models.resume import Resume
+from app.models.resume_analysis import ResumeAnalysis
+from app.models.resume_content import ResumeContent
+from app.models.skill import Skill, SkillAlias
+from app.models.resume_skill import ResumeSkill
 
+from app.models.job_category import JobCategory
+from app.models.job_role import JobRole
+from app.models.role_skill import RoleSkill
 
 config = context.config
 

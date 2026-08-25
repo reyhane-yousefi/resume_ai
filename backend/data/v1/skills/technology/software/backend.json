@@ -1,0 +1,984 @@
+[
+  {
+    "name": "Python",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["Python3", "Python 3"],
+    "description": "General purpose programming language for backend development.",
+    "weight": 1.0
+  },
+  {
+    "name": "Java",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["Java SE"],
+    "description": "Enterprise backend programming language.",
+    "weight": 0.95
+  },
+  {
+    "name": "C#",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["C Sharp", ".NET C#"],
+    "description": "Programming language used with .NET ecosystem.",
+    "weight": 0.92
+  },
+  {
+    "name": "Go",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["Golang"],
+    "description": "Backend language focused on concurrency and performance.",
+    "weight": 0.90
+  },
+  {
+    "name": "Rust",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": [],
+    "description": "Systems programming language with memory safety.",
+    "weight": 0.85
+  },
+  {
+    "name": "PHP",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": [],
+    "description": "Backend language commonly used for web applications.",
+    "weight": 0.80
+  },
+  {
+    "name": "Node.js",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["NodeJS"],
+    "description": "JavaScript runtime for backend development.",
+    "weight": 0.90
+  },
+  {
+    "name": "TypeScript",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["TS"],
+    "description": "Typed superset of JavaScript used in backend services.",
+    "weight": 0.88
+  },
+  {
+    "name": "JavaScript",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": ["JS"],
+    "description": "Programming language used with Node.js backend.",
+    "weight": 0.85
+  },
+  {
+    "name": "Kotlin",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": [],
+    "description": "Modern JVM language for backend applications.",
+    "weight": 0.82
+  },
+  {
+    "name": "Scala",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": [],
+    "description": "JVM language commonly used for distributed systems.",
+    "weight": 0.80
+  },
+  {
+    "name": "Ruby",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": [],
+    "description": "Programming language used with Ruby on Rails.",
+    "weight": 0.75
+  },
+  {
+    "name": "Perl",
+    "category": "Programming Language",
+    "subcategory": "Backend",
+    "aliases": [],
+    "description": "Scripting language used in legacy backend systems.",
+    "weight": 0.60
+  },
+  {
+    "name": "Bash",
+    "category": "Programming Language",
+    "subcategory": "Scripting",
+    "aliases": ["Shell", "Shell Script"],
+    "description": "Unix shell scripting language.",
+    "weight": 0.70
+  },
+  {
+    "name": "PowerShell",
+    "category": "Programming Language",
+    "subcategory": "Scripting",
+    "aliases": [],
+    "description": "Windows automation and scripting language.",
+    "weight": 0.68
+  },
+{
+  "name": "FastAPI",
+  "category": "Backend Framework",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Modern high-performance Python API framework.",
+  "weight": 1.0
+},
+{
+  "name": "Django",
+  "category": "Backend Framework",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Full-stack Python web framework.",
+  "weight": 0.98
+},
+{
+  "name": "Flask",
+  "category": "Backend Framework",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Lightweight Python web framework.",
+  "weight": 0.90
+},
+{
+  "name": "Starlette",
+  "category": "Backend Framework",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "ASGI framework used by FastAPI.",
+  "weight": 0.82
+},
+{
+  "name": "Spring Boot",
+  "category": "Backend Framework",
+  "subcategory": "Java",
+  "aliases": ["Spring"],
+  "description": "Java enterprise backend framework.",
+  "weight": 0.95
+},
+{
+  "name": "ASP.NET Core",
+  "category": "Backend Framework",
+  "subcategory": ".NET",
+  "aliases": ["ASP.NET"],
+  "description": ".NET backend framework.",
+  "weight": 0.93
+},
+{
+  "name": "Express.js",
+  "category": "Backend Framework",
+  "subcategory": "Node.js",
+  "aliases": ["Express"],
+  "description": "Minimal Node.js web framework.",
+  "weight": 0.92
+},
+{
+  "name": "NestJS",
+  "category": "Backend Framework",
+  "subcategory": "Node.js",
+  "aliases": ["Nest"],
+  "description": "Scalable TypeScript backend framework.",
+  "weight": 0.90
+},
+{
+  "name": "Koa",
+  "category": "Backend Framework",
+  "subcategory": "Node.js",
+  "aliases": [],
+  "description": "Lightweight Node.js framework.",
+  "weight": 0.75
+},
+{
+  "name": "Hapi",
+  "category": "Backend Framework",
+  "subcategory": "Node.js",
+  "aliases": [],
+  "description": "Rich Node.js backend framework.",
+  "weight": 0.72
+},
+{
+  "name": "Laravel",
+  "category": "Backend Framework",
+  "subcategory": "PHP",
+  "aliases": [],
+  "description": "Modern PHP framework.",
+  "weight": 0.90
+},
+{
+  "name": "Symfony",
+  "category": "Backend Framework",
+  "subcategory": "PHP",
+  "aliases": [],
+  "description": "Enterprise PHP framework.",
+  "weight": 0.82
+},
+{
+  "name": "Ruby on Rails",
+  "category": "Backend Framework",
+  "subcategory": "Ruby",
+  "aliases": ["Rails"],
+  "description": "Ruby web application framework.",
+  "weight": 0.82
+},
+{
+  "name": "Gin",
+  "category": "Backend Framework",
+  "subcategory": "Go",
+  "aliases": [],
+  "description": "Go HTTP framework.",
+  "weight": 0.80
+},
+{
+  "name": "Fiber",
+  "category": "Backend Framework",
+  "subcategory": "Go",
+  "aliases": [],
+  "description": "Express-inspired Go framework.",
+  "weight": 0.76
+},
+{
+  "name": "Echo",
+  "category": "Backend Framework",
+  "subcategory": "Go",
+  "aliases": [],
+  "description": "High-performance Go web framework.",
+  "weight": 0.74
+},
+{
+  "name": "Actix Web",
+  "category": "Backend Framework",
+  "subcategory": "Rust",
+  "aliases": [],
+  "description": "Rust web framework.",
+  "weight": 0.75
+},
+{
+  "name": "Rocket",
+  "category": "Backend Framework",
+  "subcategory": "Rust",
+  "aliases": [],
+  "description": "Rust backend framework.",
+  "weight": 0.70
+},
+{
+  "name": "PostgreSQL",
+  "category": "Database",
+  "subcategory": "Relational",
+  "aliases": ["Postgres"],
+  "description": "Advanced open-source relational database.",
+  "weight": 1.0
+},
+{
+  "name": "MySQL",
+  "category": "Database",
+  "subcategory": "Relational",
+  "aliases": [],
+  "description": "Popular relational database.",
+  "weight": 0.95
+},
+{
+  "name": "MariaDB",
+  "category": "Database",
+  "subcategory": "Relational",
+  "aliases": [],
+  "description": "Open-source fork of MySQL.",
+  "weight": 0.85
+},
+{
+  "name": "SQLite",
+  "category": "Database",
+  "subcategory": "Embedded",
+  "aliases": [],
+  "description": "Lightweight embedded SQL database.",
+  "weight": 0.80
+},
+{
+  "name": "Microsoft SQL Server",
+  "category": "Database",
+  "subcategory": "Relational",
+  "aliases": ["SQL Server", "MSSQL"],
+  "description": "Enterprise relational database.",
+  "weight": 0.88
+},
+{
+  "name": "Oracle Database",
+  "category": "Database",
+  "subcategory": "Relational",
+  "aliases": ["Oracle"],
+  "description": "Enterprise relational database platform.",
+  "weight": 0.86
+},
+{
+  "name": "MongoDB",
+  "category": "Database",
+  "subcategory": "NoSQL",
+  "aliases": [],
+  "description": "Document-oriented NoSQL database.",
+  "weight": 0.92
+},
+{
+  "name": "Redis",
+  "category": "Database",
+  "subcategory": "In-Memory",
+  "aliases": [],
+  "description": "In-memory data structure store and cache.",
+  "weight": 0.95
+},
+{
+  "name": "Cassandra",
+  "category": "Database",
+  "subcategory": "NoSQL",
+  "aliases": ["Apache Cassandra"],
+  "description": "Distributed wide-column database.",
+  "weight": 0.75
+},
+{
+  "name": "CouchDB",
+  "category": "Database",
+  "subcategory": "NoSQL",
+  "aliases": [],
+  "description": "Document-oriented NoSQL database.",
+  "weight": 0.65
+},
+{
+  "name": "Neo4j",
+  "category": "Database",
+  "subcategory": "Graph",
+  "aliases": [],
+  "description": "Graph database management system.",
+  "weight": 0.72
+},
+{
+  "name": "Elasticsearch",
+  "category": "Database",
+  "subcategory": "Search Engine",
+  "aliases": ["ElasticSearch", "Elastic"],
+  "description": "Distributed search and analytics engine.",
+  "weight": 0.90
+},
+{
+  "name": "OpenSearch",
+  "category": "Database",
+  "subcategory": "Search Engine",
+  "aliases": [],
+  "description": "Open-source search and analytics engine.",
+  "weight": 0.75
+},
+{
+  "name": "InfluxDB",
+  "category": "Database",
+  "subcategory": "Time Series",
+  "aliases": [],
+  "description": "Time-series database.",
+  "weight": 0.68
+},
+{
+  "name": "DynamoDB",
+  "category": "Database",
+  "subcategory": "Cloud NoSQL",
+  "aliases": [],
+  "description": "AWS managed NoSQL database.",
+  "weight": 0.82
+},
+{
+  "name": "Firebase Firestore",
+  "category": "Database",
+  "subcategory": "Cloud NoSQL",
+  "aliases": ["Firestore"],
+  "description": "Google cloud document database.",
+  "weight": 0.78
+},
+{
+  "name": "Amazon RDS",
+  "category": "Database",
+  "subcategory": "Managed Database",
+  "aliases": ["RDS"],
+  "description": "Managed relational database service.",
+  "weight": 0.80
+},
+{
+  "name": "CockroachDB",
+  "category": "Database",
+  "subcategory": "Distributed SQL",
+  "aliases": [],
+  "description": "Distributed SQL database.",
+  "weight": 0.70
+},
+{
+  "name": "Supabase",
+  "category": "Database",
+  "subcategory": "Backend Platform",
+  "aliases": [],
+  "description": "Open-source Firebase alternative based on PostgreSQL.",
+  "weight": 0.76
+},
+{
+  "name": "Prisma",
+  "category": "Database",
+  "subcategory": "Database Toolkit",
+  "aliases": [],
+  "description": "Modern database toolkit and ORM ecosystem.",
+  "weight": 0.72
+},
+{
+  "name": "SQLAlchemy",
+  "category": "ORM",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Python ORM and SQL toolkit.",
+  "weight": 1.0
+},
+{
+  "name": "Alembic",
+  "category": "Migration",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Database migration tool for SQLAlchemy.",
+  "weight": 0.95
+},
+{
+  "name": "Django ORM",
+  "category": "ORM",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Built-in ORM for Django.",
+  "weight": 0.95
+},
+{
+  "name": "Pydantic",
+  "category": "Validation",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "Data validation and serialization library.",
+  "weight": 0.95
+},
+{
+  "name": "SQLModel",
+  "category": "ORM",
+  "subcategory": "Python",
+  "aliases": [],
+  "description": "ORM built on SQLAlchemy and Pydantic.",
+  "weight": 0.85
+},
+{
+  "name": "Hibernate",
+  "category": "ORM",
+  "subcategory": "Java",
+  "aliases": [],
+  "description": "Popular Java ORM framework.",
+  "weight": 0.95
+},
+{
+  "name": "JPA",
+  "category": "ORM",
+  "subcategory": "Java",
+  "aliases": ["Jakarta Persistence API"],
+  "description": "Java persistence specification.",
+  "weight": 0.90
+},
+{
+  "name": "Entity Framework Core",
+  "category": "ORM",
+  "subcategory": ".NET",
+  "aliases": ["EF Core"],
+  "description": ".NET object-relational mapper.",
+  "weight": 0.95
+},
+{
+  "name": "TypeORM",
+  "category": "ORM",
+  "subcategory": "Node.js",
+  "aliases": [],
+  "description": "TypeScript ORM.",
+  "weight": 0.85
+},
+{
+  "name": "Sequelize",
+  "category": "ORM",
+  "subcategory": "Node.js",
+  "aliases": [],
+  "description": "ORM for Node.js.",
+  "weight": 0.82
+},
+{
+  "name": "Mongoose",
+  "category": "ORM",
+  "subcategory": "MongoDB",
+  "aliases": [],
+  "description": "MongoDB ODM for Node.js.",
+  "weight": 0.90
+},
+{
+  "name": "Prisma ORM",
+  "category": "ORM",
+  "subcategory": "Node.js",
+  "aliases": ["Prisma"],
+  "description": "Modern ORM for TypeScript.",
+  "weight": 0.92
+},
+{
+  "name": "Doctrine ORM",
+  "category": "ORM",
+  "subcategory": "PHP",
+  "aliases": [],
+  "description": "ORM for PHP applications.",
+  "weight": 0.80
+},
+{
+  "name": "Eloquent ORM",
+  "category": "ORM",
+  "subcategory": "Laravel",
+  "aliases": ["Eloquent"],
+  "description": "Laravel ORM.",
+  "weight": 0.90
+},
+{
+  "name": "Liquibase",
+  "category": "Migration",
+  "subcategory": "Database",
+  "aliases": [],
+  "description": "Database schema migration tool.",
+  "weight": 0.82
+},
+{
+  "name": "Flyway",
+  "category": "Migration",
+  "subcategory": "Database",
+  "aliases": [],
+  "description": "Version control for databases.",
+  "weight": 0.85
+},
+{
+  "name": "Database Normalization",
+  "category": "Database Design",
+  "subcategory": "SQL",
+  "aliases": ["Normalization"],
+  "description": "Database normalization principles.",
+  "weight": 0.80
+},
+{
+  "name": "Database Indexing",
+  "category": "Database Design",
+  "subcategory": "SQL",
+  "aliases": ["Indexing"],
+  "description": "Database indexing and optimization.",
+  "weight": 0.90
+},
+{
+  "name": "Query Optimization",
+  "category": "Database Design",
+  "subcategory": "SQL",
+  "aliases": [],
+  "description": "SQL query optimization techniques.",
+  "weight": 0.90
+},
+{
+  "name": "Transaction Management",
+  "category": "Database",
+  "subcategory": "SQL",
+  "aliases": ["ACID Transactions"],
+  "description": "Database transaction management.",
+  "weight": 0.88
+},
+{
+  "name": "REST API",
+  "category": "API",
+  "subcategory": "Communication",
+  "aliases": ["REST"],
+  "description": "Representational State Transfer API architecture.",
+  "weight": 1.0
+},
+{
+  "name": "GraphQL",
+  "category": "API",
+  "subcategory": "Communication",
+  "aliases": [],
+  "description": "Query language for APIs.",
+  "weight": 0.92
+},
+{
+  "name": "gRPC",
+  "category": "API",
+  "subcategory": "Communication",
+  "aliases": [],
+  "description": "High-performance RPC framework.",
+  "weight": 0.88
+},
+{
+  "name": "WebSocket",
+  "category": "Communication",
+  "subcategory": "Realtime",
+  "aliases": ["Web Sockets"],
+  "description": "Full-duplex realtime communication protocol.",
+  "weight": 0.90
+},
+{
+  "name": "Server-Sent Events",
+  "category": "Communication",
+  "subcategory": "Realtime",
+  "aliases": ["SSE"],
+  "description": "One-way realtime communication.",
+  "weight": 0.72
+},
+{
+  "name": "Webhook",
+  "category": "Communication",
+  "subcategory": "Integration",
+  "aliases": ["Webhooks"],
+  "description": "HTTP callback mechanism.",
+  "weight": 0.85
+},
+{
+  "name": "OpenAPI",
+  "category": "API",
+  "subcategory": "Documentation",
+  "aliases": ["OpenAPI Specification"],
+  "description": "API specification standard.",
+  "weight": 0.90
+},
+{
+  "name": "Swagger",
+  "category": "API",
+  "subcategory": "Documentation",
+  "aliases": ["Swagger UI"],
+  "description": "Interactive API documentation.",
+  "weight": 0.90
+},
+{
+  "name": "Postman",
+  "category": "API",
+  "subcategory": "Testing",
+  "aliases": [],
+  "description": "API testing platform.",
+  "weight": 0.95
+},
+{
+  "name": "Insomnia",
+  "category": "API",
+  "subcategory": "Testing",
+  "aliases": [],
+  "description": "REST and GraphQL testing tool.",
+  "weight": 0.72
+},
+{
+  "name": "JSON",
+  "category": "Data Format",
+  "subcategory": "Serialization",
+  "aliases": [],
+  "description": "JavaScript Object Notation.",
+  "weight": 0.95
+},
+{
+  "name": "XML",
+  "category": "Data Format",
+  "subcategory": "Serialization",
+  "aliases": [],
+  "description": "Extensible Markup Language.",
+  "weight": 0.70
+},
+{
+  "name": "YAML",
+  "category": "Data Format",
+  "subcategory": "Configuration",
+  "aliases": [],
+  "description": "Human-readable configuration format.",
+  "weight": 0.78
+},
+{
+  "name": "Protocol Buffers",
+  "category": "Data Format",
+  "subcategory": "Serialization",
+  "aliases": ["Protobuf"],
+  "description": "Binary serialization format.",
+  "weight": 0.80
+},
+{
+  "name": "MessagePack",
+  "category": "Data Format",
+  "subcategory": "Serialization",
+  "aliases": [],
+  "description": "Compact binary object serialization.",
+  "weight": 0.65
+},
+{
+  "name": "OAuth 2.0",
+  "category": "Authentication",
+  "subcategory": "Protocol",
+  "aliases": ["OAuth2"],
+  "description": "Authorization framework.",
+  "weight": 0.95
+},
+{
+  "name": "OpenID Connect",
+  "category": "Authentication",
+  "subcategory": "Protocol",
+  "aliases": ["OIDC"],
+  "description": "Identity layer on OAuth2.",
+  "weight": 0.82
+},
+{
+  "name": "JWT",
+  "category": "Authentication",
+  "subcategory": "Token",
+  "aliases": ["JSON Web Token"],
+  "description": "Compact authentication token.",
+  "weight": 0.95
+},
+{
+  "name": "Bearer Token",
+  "category": "Authentication",
+  "subcategory": "Token",
+  "aliases": [],
+  "description": "Authorization header token.",
+  "weight": 0.80
+},
+{
+  "name": "API Versioning",
+  "category": "API",
+  "subcategory": "Design",
+  "aliases": [],
+  "description": "Managing multiple API versions.",
+  "weight": 0.82
+},
+{
+  "name": "Rate Limiting",
+  "category": "API",
+  "subcategory": "Security",
+  "aliases": [],
+  "description": "Limiting request frequency.",
+  "weight": 0.82
+},
+{
+  "name": "Pagination",
+  "category": "API",
+  "subcategory": "Design",
+  "aliases": [],
+  "description": "Paginating API responses.","weight": 0.80
+},
+{
+  "name": "CORS",
+  "category": "Web",
+  "subcategory": "Security",
+  "aliases": ["Cross-Origin Resource Sharing"],
+  "description": "Cross-origin access policy.",
+  "weight": 0.82
+},
+{
+  "name": "HTTP",
+  "category": "Protocol",
+  "subcategory": "Web",
+  "aliases": [],
+  "description": "Hypertext Transfer Protocol.",
+  "weight": 0.95
+},
+{
+  "name": "HTTPS",
+  "category": "Protocol",
+  "subcategory": "Web",
+  "aliases": [],
+  "description": "Secure HTTP communication.",
+  "weight": 0.95
+},
+{
+  "name": "Authentication",
+  "category": "Security",
+  "subcategory": "Identity",
+  "aliases": [],
+  "description": "User authentication concepts.",
+  "weight": 1.0
+},
+{
+  "name": "Authorization",
+  "category": "Security",
+  "subcategory": "Identity",
+  "aliases": [],
+  "description": "Access control and permissions.",
+  "weight": 1.0
+},
+{
+  "name": "JWT Authentication",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": ["JWT"],
+  "description": "Authentication using JSON Web Tokens.",
+  "weight": 1.0
+},
+{
+  "name": "OAuth2",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": ["OAuth 2.0"],
+  "description": "OAuth2 authorization framework.",
+  "weight": 0.95
+},
+{
+  "name": "OpenID Connect",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": ["OIDC"],
+  "description": "Identity layer on top of OAuth2.",
+  "weight": 0.88
+},
+{
+  "name": "RBAC",
+  "category": "Security",
+  "subcategory": "Authorization",
+  "aliases": ["Role Based Access Control"],
+  "description": "Role-based authorization model.",
+  "weight": 0.95
+},
+{
+  "name": "ABAC",
+  "category": "Security",
+  "subcategory": "Authorization",
+  "aliases": ["Attribute Based Access Control"],
+  "description": "Attribute-based authorization.",
+  "weight": 0.75
+},
+{
+  "name": "Permission Management",
+  "category": "Security",
+  "subcategory": "Authorization",
+  "aliases": [],
+  "description": "Managing application permissions.",
+  "weight": 0.90
+},
+{
+  "name": "Session Management",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": [],
+  "description": "Managing authenticated sessions.",
+  "weight": 0.85
+},
+{
+  "name": "Refresh Token",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": [],
+  "description": "JWT refresh token mechanism.",
+  "weight": 0.90
+},
+{
+  "name": "Access Token",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": [],
+  "description": "JWT access token.",
+  "weight": 0.90
+},
+{
+  "name": "Password Hashing",
+  "category": "Security",
+  "subcategory": "Passwords",
+  "aliases": [],
+  "description": "Secure password hashing.",
+  "weight": 1.0
+},
+{
+  "name": "bcrypt",
+  "category": "Security",
+  "subcategory": "Passwords",
+  "aliases": [],
+  "description": "Password hashing algorithm.",
+  "weight": 0.95
+},
+{
+  "name": "Argon2",
+  "category": "Security",
+  "subcategory": "Passwords",
+  "aliases": [],
+  "description": "Modern password hashing algorithm.",
+  "weight": 0.92
+},
+{
+  "name": "HTTPS",
+  "category": "Security",
+  "subcategory": "Transport",
+  "aliases": [],
+  "description": "Secure HTTP communication.",
+  "weight": 0.95
+},
+{
+  "name": "TLS",
+  "category": "Security",
+  "subcategory": "Transport",
+  "aliases": ["SSL/TLS"],
+  "description": "Transport Layer Security.",
+  "weight": 0.90
+},
+{
+  "name": "CORS",
+  "category": "Security",
+  "subcategory": "Web",
+  "aliases": [],
+  "description": "Cross-Origin Resource Sharing.",
+  "weight": 0.85
+},
+{
+  "name": "CSRF Protection",
+  "category": "Security",
+  "subcategory": "Web",
+  "aliases": ["CSRF"],
+  "description": "Cross-site request forgery protection.",
+  "weight": 0.90
+},
+{
+  "name": "XSS Prevention",
+  "category": "Security",
+  "subcategory": "Web",
+  "aliases": ["Cross Site Scripting"],
+  "description": "Protection against XSS attacks.",
+  "weight": 0.90
+},
+{
+  "name": "SQL Injection Prevention",
+  "category": "Security",
+  "subcategory": "Database",
+  "aliases": ["SQL Injection"],
+  "description": "Preventing SQL injection attacks.",
+  "weight": 0.95
+},
+{
+  "name": "OWASP Top 10",
+  "category": "Security",
+  "subcategory": "Best Practices",
+  "aliases": [],
+  "description": "OWASP Top 10 web vulnerabilities.",
+  "weight": 0.95
+},
+{
+  "name": "Secrets Management",
+  "category": "Security","subcategory": "Infrastructure",
+  "aliases": [],
+  "description": "Managing secrets securely.",
+  "weight": 0.82
+},
+{
+  "name": "Environment Variables",
+  "category": "Security",
+  "subcategory": "Configuration",
+  "aliases": [".env"],
+  "description": "Configuration using environment variables.",
+  "weight": 0.90
+},
+{
+  "name": "API Key",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": ["API Keys"],
+  "description": "API authentication using keys.",
+  "weight": 0.85
+},
+{
+  "name": "Two Factor Authentication",
+  "category": "Security",
+  "subcategory": "Authentication",
+  "aliases": ["2FA", "MFA"],
+  "description": "Multi-factor authentication.",
+  "weight": 0.82
+}
+]

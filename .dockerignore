@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+pycache
+*.pyc
+.pytest_cache
+node_modules
+dist
+build
+.vscode
+.idea
+structure.txt
+docs

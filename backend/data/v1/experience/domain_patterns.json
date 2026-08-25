@@ -1,0 +1,30 @@
+{
+  "software": [
+    "backend",
+    "frontend",
+    "api",
+    "database",
+    "cloud",
+    "software",
+    "application"
+  ],
+  "engineering": [
+    "design",
+    "manufacturing",
+    "simulation",
+    "cad",
+    "prototype"
+  ],
+  "business": [
+    "sales",
+    "marketing",
+    "finance",
+    "management"
+  ],
+  "healthcare": [
+    "patient",
+    "clinical",
+    "medical",
+    "hospital"
+  ]
+}

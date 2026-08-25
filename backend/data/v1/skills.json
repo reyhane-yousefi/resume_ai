@@ -1,0 +1,832 @@
+[
+    {
+        "id": 1,
+        "name": "Python",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "A general-purpose programming language widely used in backend development, automation, data science and AI.",
+        "weight": 1.0,
+        "slug": "python"
+    },
+    {
+        "id": 2,
+        "name": "JavaScript",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Frontend",
+        "description": "Programming language used for web development and modern applications.",
+        "weight": 1.0,
+        "slug": "javascript"
+    },
+    {
+        "id": 3,
+        "name": "TypeScript",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Frontend",
+        "description": "Typed programming language built on JavaScript.",
+        "weight": 1.0,
+        "slug": "typescript"
+    },
+    {
+        "id": 4,
+        "name": "Java",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Object-oriented programming language used in enterprise applications.",
+        "weight": 1.0,
+        "slug": "java"
+    },
+    {
+        "id": 5,
+        "name": "C#",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Programming language used in the .NET ecosystem.",
+        "weight": 1.0,
+        "slug": "csharp"
+    },
+    {
+        "id": 6,
+        "name": "C++",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Systems",
+        "description": "High-performance programming language used in systems and embedded development.",
+        "weight": 1.0,
+        "slug": "cpp"
+    },
+    {
+        "id": 7,
+        "name": "C",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Systems",
+        "description": "Low-level programming language used in operating systems and embedded systems.",
+        "weight": 1.0,
+        "slug": "c"
+    },
+    {
+        "id": 8,
+        "name": "Go",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Programming language designed for scalable backend and cloud systems.",
+        "weight": 1.0,
+        "slug": "go"
+    },
+    {
+        "id": 9,
+        "name": "Rust",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Systems",
+        "description": "Systems programming language focused on safety and performance.",
+        "weight": 1.0,
+        "slug": "rust"
+    },
+    {
+        "id": 10,
+        "name": "PHP",
+        "type": "programming_language",
+        "category": "Software Development",
+        "subcategory": "Web",
+        "description": "Programming language commonly used for web applications.",
+        "weight": 1.0,
+        "slug": "php"
+    },
+    {
+        "id": 11,
+        "name": "FastAPI",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Modern Python framework for building APIs.",
+        "weight": 1.0,
+        "slug": "fastapi"
+    },
+    {
+        "id": 12,
+        "name": "Django",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Python web framework for rapid application development.",
+        "weight": 1.0,
+        "slug": "django"
+    },
+    {
+        "id": 13,
+        "name": "Flask",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Lightweight Python web framework.",
+        "weight": 1.0,
+        "slug": "flask"
+    },
+    {
+        "id": 14,
+        "name": "Spring Boot",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Java framework for enterprise backend applications.",
+        "weight": 1.0,
+        "slug": "spring_boot"
+    },
+    {
+        "id": 15,
+        "name": "React",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Frontend",
+        "description": "JavaScript library for building user interfaces.",
+        "weight": 1.0,
+        "slug": "react"
+    },
+    {
+        "id": 16,
+        "name": "Angular",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Frontend",
+        "description": "Frontend framework for building web applications.",
+        "weight": 1.0,
+        "slug": "angular"
+    },
+    {
+        "id": 17,
+        "name": "Vue.js",
+        "type": "framework",
+        "category": "Software Development",
+        "subcategory": "Frontend",
+        "description": "Progressive JavaScript framework for user interfaces.",
+        "weight": 1.0,
+        "slug": "vue"
+    },
+    {
+        "id": 18,
+        "name": "Flutter",
+        "type": "framework",
+        "category": "Mobile Development",
+        "subcategory": "Cross Platform",
+        "description": "Framework for building cross-platform applications.",
+        "weight": 1.0,
+        "slug": "flutter"
+    },
+    {
+        "id": 19,
+        "name": "REST API",
+        "type": "hard_skill",
+        "category": "Software Development",
+        "subcategory": "Backend",
+        "description": "Designing and developing RESTful web services.",
+        "weight": 1.0,
+        "slug": "rest_api"
+    },
+    {
+        "id": 20,
+        "name": "GraphQL",
+        "type": "technology",
+        "category": "Software Development",
+        "subcategory": "API",
+        "description": "Query language for APIs.",
+        "weight": 1.0,
+        "slug": "graphql"
+    },
+    {
+        "id": 21,
+        "name": "Microservices",
+        "type": "architecture",
+        "category": "Software Development",
+        "subcategory": "Architecture",
+        "description": "Architectural style based on independent services.",
+        "weight": 1.0,
+        "slug": "microservices"
+    },
+    {
+        "id": 22,
+        "name": "PostgreSQL",
+        "type": "database",
+        "category": "Database",
+        "subcategory": "Relational Database",
+        "description": "Advanced open-source relational database system.",
+        "weight": 1.0,
+        "slug": "postgresql"
+    },
+    {
+        "id": 23,
+        "name": "MySQL",
+        "type": "database",
+        "category": "Database",
+        "subcategory": "Relational Database",
+        "description": "Popular relational database management system.",
+        "weight": 1.0,
+        "slug": "mysql"
+    },
+    {
+        "id": 24,
+        "name": "MongoDB",
+        "type": "database",
+        "category": "Database",
+        "subcategory": "NoSQL Database",
+        "description": "Document-oriented NoSQL database.",
+        "weight": 1.0,
+        "slug": "mongodb"
+    },
+    {
+        "id": 25,
+        "name": "Redis",
+        "type": "database",
+        "category": "Database",
+        "subcategory": "Cache",
+        "description": "In-memory data structure store used for caching and fast data access.",
+        "weight": 1.0,
+        "slug": "redis"
+    },
+    {
+        "id": 26,
+        "name": "SQLite",
+        "type": "database",
+        "category": "Database",
+        "subcategory": "Embedded Database",
+        "description": "Lightweight embedded relational database.",
+        "weight": 1.0,
+        "slug": "sqlite"
+    },
+    {
+        "id": 27,
+        "name": "SQL",
+        "type": "hard_skill",
+        "category": "Database",
+        "subcategory": "Query Language",
+        "description": "Language used for managing and querying relational databases.",
+        "weight": 1.0,
+        "slug": "sql"
+    },
+    {
+        "id": 28,
+        "name": "Docker",
+        "type": "tool",
+        "category": "DevOps",
+        "subcategory": "Containerization",
+        "description": "Platform for containerizing and deploying applications.",
+        "weight": 1.0,
+        "slug": "docker"
+    },
+    {
+        "id": 29,
+        "name": "Kubernetes",
+        "type": "tool",
+        "category": "DevOps",
+        "subcategory": "Container Orchestration",
+        "description": "System for managing containerized applications.",
+        "weight": 1.0,
+        "slug": "kubernetes"
+    },
+    {
+        "id": 30,
+        "name": "Git",
+        "type": "tool",
+        "category": "Software Development",
+        "subcategory": "Version Control",
+        "description": "Distributed version control system.",
+        "weight": 1.0,
+        "slug": "git"
+    },
+    {
+        "id": 31,
+        "name": "GitHub",
+        "type": "tool",
+        "category": "Software Development",
+        "subcategory": "Collaboration",
+        "description": "Platform for hosting and managing Git repositories.",
+        "weight": 1.0,
+        "slug": "github"
+    },
+    {
+        "id": 32,
+        "name": "Linux",
+        "type": "operating_system",
+        "category": "Systems",
+        "subcategory": "Operating System",
+        "description": "Open-source operating system widely used in servers.",
+        "weight": 1.0,
+        "slug": "linux"
+    },
+    {
+        "id": 33,
+        "name": "Bash",
+        "type": "tool",
+        "category": "Systems",
+        "subcategory": "Command Line",
+        "description": "Shell scripting language for Linux environments.",
+        "weight": 1.0,
+        "slug": "bash"
+    },
+    {
+        "id": 34,
+        "name": "AWS",
+        "type": "cloud_platform",
+        "category": "Cloud Computing",
+        "subcategory": "Cloud Provider",
+        "description": "Amazon cloud computing platform.",
+        "weight": 1.0,
+        "slug": "aws"
+    },
+    {
+        "id": 35,
+        "name": "Microsoft Azure",
+        "type": "cloud_platform",
+        "category": "Cloud Computing",
+        "subcategory": "Cloud Provider",
+        "description": "Microsoft cloud computing platform.",
+        "weight": 1.0,
+        "slug": "azure"
+    },
+    {
+        "id": 36,
+        "name": "Google Cloud Platform",
+        "type": "cloud_platform",
+        "category": "Cloud Computing",
+        "subcategory": "Cloud Provider",
+        "description": "Google cloud infrastructure platform.",
+        "weight": 1.0,
+        "slug": "google_cloud"
+    },
+    {
+        "id": 37,
+        "name": "MATLAB",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "Simulation",
+        "description": "Programming and simulation environment used in engineering and scientific computing.",
+        "weight": 1.0,
+        "slug": "matlab"
+    },
+    {
+        "id": 38,
+        "name": "Simulink",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "Simulation",
+        "description": "Block diagram simulation environment for dynamic systems.",
+        "weight": 1.0,
+        "slug": "simulink"
+    },
+    {
+        "id": 39,
+        "name": "AutoCAD",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "CAD",
+        "description": "Computer-aided design software for technical drawings.",
+        "weight": 1.0,
+        "slug": "autocad"
+    },
+    {
+        "id": 40,
+        "name": "SolidWorks",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "Mechanical Design",
+        "description": "3D CAD software for mechanical design and modeling.",
+        "weight": 1.0,
+        "slug": "solidworks"
+    },
+    {
+        "id": 41,
+        "name": "CATIA",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "Mechanical Design",
+        "description": "Advanced CAD software used in aerospace and automotive industries.",
+        "weight": 1.0,
+        "slug": "catia"
+    },
+    {
+        "id": 42,
+        "name": "ANSYS",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "Simulation",
+        "description": "Engineering simulation software for structural and fluid analysis.",
+        "weight": 1.0,
+        "slug": "ansys"
+    },
+    {
+        "id": 43,
+        "name": "COMSOL",
+        "type": "tool",
+        "category": "Engineering",
+        "subcategory": "Multiphysics Simulation",
+        "description": "Simulation software for multiphysics engineering problems.",
+        "weight": 1.0,
+        "slug": "comsol"
+    },
+    {
+        "id": 44,
+        "name": "PLC",
+        "type": "technology",
+        "category": "Engineering",
+        "subcategory": "Industrial Automation",
+        "description": "Programmable logic controllers used in industrial automation.",
+        "weight": 1.0,
+        "slug": "plc"
+    },
+    {
+        "id": 45,
+        "name": "SCADA",
+        "type": "technology",
+        "category": "Engineering",
+        "subcategory": "Industrial Automation",
+        "description": "Supervisory control and data acquisition systems.",
+        "weight": 1.0,
+        "slug": "scada"
+    },
+    {
+        "id": 46,
+        "name": "Embedded Systems",
+        "type": "hard_skill",
+        "category": "Engineering",
+        "subcategory": "Computer Engineering",
+        "description": "Hardware and software integrated systems.",
+        "weight": 1.0,
+        "slug": "embedded_systems"
+    },
+    {
+        "id": 47,
+        "name": "Arduino",
+        "type": "platform",
+        "category": "Engineering",
+        "subcategory": "Embedded",
+        "description": "Open-source electronics platform.",
+        "weight": 1.0,
+        "slug": "arduino"
+    },
+    {
+        "id": 48,
+        "name": "Raspberry Pi",
+        "type": "platform",
+        "category": "Engineering",
+        "subcategory": "Embedded",
+        "description": "Single-board computer platform.",
+        "weight": 1.0,
+        "slug": "raspberry_pi"
+    },
+    {
+        "id": 49,
+        "name": "Digital Circuits",
+        "type": "hard_skill",
+        "category": "Electrical Engineering",
+        "subcategory": "Electronics",
+        "description": "Design and analysis of digital electronic circuits.",
+        "weight": 1.0,
+        "slug": "digital_circuits"
+    },
+    {
+        "id": 50,
+        "name": "Analog Electronics",
+        "type": "hard_skill",
+        "category": "Electrical Engineering",
+        "subcategory": "Electronics",
+        "description": "Design and analysis of analog electronic systems.",
+        "weight": 1.0,
+        "slug": "analog_electronics"
+    },
+    {
+        "id": 51,
+        "name": "Signal Processing",
+        "type": "hard_skill",
+        "category": "Electrical Engineering",
+        "subcategory": "Communication",
+        "description": "Processing and analysis of digital and analog signals.",
+        "weight": 1.0,
+        "slug": "signal_processing"
+    },
+    {
+        "id": 52,
+        "name": "Control Systems",
+        "type": "hard_skill",
+        "category": "Engineering",
+        "subcategory": "Automation",
+        "description": "Design and analysis of automatic control systems.",
+        "weight": 1.0,
+        "slug": "control_systems"
+    },
+    {
+        "id": 53,
+        "name": "Thermodynamics",
+        "type": "hard_skill",
+        "category": "Mechanical Engineering",
+        "subcategory": "Energy Systems",
+        "description": "Study of heat, energy and thermodynamic processes.",
+        "weight": 1.0,
+        "slug": "thermodynamics"
+    },
+    {
+        "id": 54,
+        "name": "Fluid Mechanics",
+        "type": "hard_skill",
+        "category": "Mechanical Engineering",
+        "subcategory": "Mechanics",
+        "description": "Study of fluid behavior and flow systems.",
+        "weight": 1.0,
+        "slug": "fluid_mechanics"
+    },
+    {
+        "id": 55,
+        "name": "Manufacturing Processes",
+        "type": "hard_skill",
+        "category": "Mechanical Engineering",
+        "subcategory": "Production",
+        "description": "Industrial manufacturing methods and processes.",
+        "weight": 1.0,
+        "slug": "manufacturing_processes"
+    },
+    {
+        "id": 56,
+        "name": "Structural Analysis",
+        "type": "hard_skill",
+        "category": "Civil Engineering",
+        "subcategory": "Structures",
+        "description": "Analysis of structural systems and loads.",
+        "weight": 1.0,
+        "slug": "structural_analysis"
+    },
+    {
+        "id": 57,
+        "name": "Project Management",
+        "type": "soft_skill",
+        "category": "Management",
+        "subcategory": "Planning",
+        "description": "Planning and managing projects effectively.",
+        "weight": 1.0,
+        "slug": "project_management"
+    },
+    {
+        "id": 58,
+        "name": "Agile",
+        "type": "methodology",
+        "category": "Management",
+        "subcategory": "Software Management",
+        "description": "Iterative project management methodology.",
+        "weight": 1.0,
+        "slug": "agile"
+    },
+    {
+        "id": 59,
+        "name": "Scrum",
+        "type": "methodology",
+        "category": "Management",
+        "subcategory": "Software Management",
+        "description": "Agile framework for team collaboration.",
+        "weight": 1.0,
+        "slug": "scrum"
+    },
+    {
+        "id": 60,
+        "name": "Communication",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Interpersonal",
+        "description": "Ability to exchange information clearly and effectively.",
+        "weight": 1.0,
+        "slug": "communication"
+    },
+    {
+        "id": 61,
+        "name": "Leadership",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Management",
+        "description": "Ability to guide teams and make decisions.",
+        "weight": 1.0,
+        "slug": "leadership"
+    },
+    {
+        "id": 62,
+        "name": "Teamwork",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Collaboration",
+        "description": "Ability to collaborate effectively with others.",
+        "weight": 1.0,
+        "slug": "teamwork"
+    },
+    {
+        "id": 63,
+        "name": "Problem Solving",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Critical Thinking",
+        "description": "Ability to analyze problems and find solutions.",
+        "weight": 1.0,
+        "slug": "problem_solving"
+    },
+    {
+        "id": 64,
+        "name": "Critical Thinking",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Analysis",
+        "description": "Ability to evaluate information logically.",
+        "weight": 1.0,
+        "slug": "critical_thinking"
+    },
+    {
+        "id": 65,
+        "name": "Time Management",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Productivity",
+        "description": "Ability to manage tasks and priorities effectively.",
+        "weight": 1.0,
+        "slug": "time_management"
+    },
+    {
+        "id": 66,
+        "name": "Adaptability",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Flexibility",
+        "description": "Ability to adapt to changing environments.",
+        "weight": 1.0,
+        "slug": "adaptability"
+    },
+    {
+        "id": 67,
+        "name": "Creativity",
+        "type": "soft_skill",
+        "category": "Soft Skills",
+        "subcategory": "Innovation",
+        "description": "Ability to create new ideas and approaches.",
+        "weight": 1.0,
+        "slug": "creativity"
+    },
+    {
+        "id": 68,
+        "name": "Negotiation",
+        "type": "soft_skill",
+        "category": "Business",
+        "subcategory": "Communication",
+        "description": "Ability to negotiate agreements and deals.",
+        "weight": 1.0,
+        "slug": "negotiation"
+    },
+    {
+        "id": 69,
+        "name": "Business Analysis",
+        "type": "hard_skill",
+        "category": "Business",
+        "subcategory": "Analysis",
+        "description": "Analyzing business needs and improving processes.",
+        "weight": 1.0,
+        "slug": "business_analysis"
+    },
+    {
+        "id": 70,
+        "name": "Product Management",
+        "type": "hard_skill",
+        "category": "Business",
+        "subcategory": "Management",
+        "description": "Managing product development lifecycle.",
+        "weight": 1.0,
+        "slug": "product_management"
+    },
+    {
+        "id": 71,
+        "name": "Market Research",
+        "type": "hard_skill",
+        "category": "Marketing",
+        "subcategory": "Research",
+        "description": "Analyzing markets and customer behavior.",
+        "weight": 1.0,
+        "slug": "market_research"
+    },
+    {
+        "id": 72,
+        "name": "Content Marketing",
+        "type": "hard_skill",
+        "category": "Marketing",
+        "subcategory": "Digital Marketing",
+        "description": "Creating content strategies for marketing purposes.",
+        "weight": 1.0,
+        "slug": "content_marketing"
+    },
+    {
+        "id": 73,
+        "name": "Social Media Marketing",
+        "type": "hard_skill",
+        "category": "Marketing",
+        "subcategory": "Digital Marketing",
+        "description": "Marketing through social media platforms.",
+        "weight": 1.0,
+        "slug": "social_media_marketing"
+    },
+    {
+        "id": 74,
+        "name": "Google Ads",
+        "type": "tool",
+        "category": "Marketing",
+        "subcategory": "Advertising",
+        "description": "Online advertising platform by Google.",
+        "weight": 1.0,
+        "slug": "google_ads"
+    },
+    {
+        "id": 75,
+        "name": "Google Analytics",
+        "type": "tool",
+        "category": "Marketing",
+        "subcategory": "Analytics",
+        "description": "Website traffic and user behavior analytics platform.",
+        "weight": 1.0,
+        "slug": "analytics"
+    },
+    {
+        "id": 76,
+        "name": "Financial Modeling",
+        "type": "hard_skill",
+        "category": "Finance",
+        "subcategory": "Analysis",
+        "description": "Building financial models for decision making.",
+        "weight": 1.0,
+        "slug": "financial_modeling"
+    },
+    {
+        "id": 77,
+        "name": "Accounting",
+        "type": "hard_skill",
+        "category": "Finance",
+        "subcategory": "Financial Records",
+        "description": "Managing financial transactions and records.",
+        "weight": 1.0,
+        "slug": "accounting"
+    },
+    {
+        "id": 78,
+        "name": "Microsoft Excel",
+        "type": "tool",
+        "category": "Finance",
+        "subcategory": "Productivity",
+        "description": "Spreadsheet software for analysis and reporting.",
+        "weight": 1.0,
+        "slug": "excel"
+    },
+    {
+        "id": 79,
+        "name": "Power BI",
+        "type": "tool",
+        "category": "Data Analytics",
+        "subcategory": "Visualization",
+        "description": "Business intelligence and data visualization platform.",
+        "weight": 1.0,
+        "slug": "power_bi"
+    },
+    {
+        "id": 80,
+        "name": "Recruitment",
+        "type": "hard_skill",
+        "category": "Human Resources",
+        "subcategory": "Talent Acquisition",
+        "description": "Finding and hiring suitable candidates.",
+        "weight": 1.0,
+        "slug": "recruitment"
+    },
+    {
+        "id": 81,
+        "name": "Employee Relations",
+        "type": "hard_skill",
+        "category": "Human Resources",
+        "subcategory": "Management",
+        "description": "Managing relationships between employees and organizations.",
+        "weight": 1.0,
+        "slug": "employee_relations"
+    },
+    {
+        "id": 82,
+        "name": "Patient Care",
+        "type": "hard_skill",
+        "category": "Healthcare",
+        "subcategory": "Medical",
+        "description": "Providing medical support and patient services.",
+        "weight": 1.0,
+        "slug": "patient_care"
+    },
+    {
+        "id": 83,
+        "name": "Medical Research",
+        "type": "hard_skill",
+        "category": "Healthcare",
+        "subcategory": "Research",
+        "description": "Conducting research in medical sciences.",
+        "weight": 1.0,
+        "slug": "medical_research"
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "id": "hard_skill",
+        "name": "Hard Skill",
+        "description": "Technical and measurable abilities required to perform a specific job or task."
+    },
+    {
+        "id": "soft_skill",
+        "name": "Soft Skill",
+        "description": "Personal and interpersonal abilities related to communication, teamwork, leadership and behavior."
+    },
+    {
+        "id": "tool",
+        "name": "Tool",
+        "description": "Software, platforms, systems or applications used by professionals."
+    },
+    {
+        "id": "programming_language",
+        "name": "Programming Language",
+        "description": "Languages used for software development, automation and technical tasks."
+    },
+    {
+        "id": "framework",
+        "name": "Framework",
+        "description": "Libraries and frameworks used to build software applications."
+    },
+    {
+        "id": "database",
+        "name": "Database Technology",
+        "description": "Database systems and data storage technologies."
+    },
+    {
+        "id": "cloud",
+        "name": "Cloud Technology",
+        "description": "Cloud platforms and infrastructure technologies."
+    },
+    {
+        "id": "methodology",
+        "name": "Methodology",
+        "description": "Professional methodologies, processes and working approaches."
+    },
+    {
+        "id": "certification",
+        "name": "Certification",
+        "description": "Professional certificates proving knowledge or expertise."
+    },
+    {
+        "id": "language",
+        "name": "Language",
+        "description": "Human languages used in professional environments."
+    }
+]

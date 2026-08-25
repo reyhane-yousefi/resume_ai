@@ -1,0 +1,417 @@
+[
+    {
+        "skill": "Python",
+        "aliases": [
+            "python",
+            "python3",
+            "py",
+            "python programming"
+        ],
+        "id": 1
+    },
+    {
+        "skill": "JavaScript",
+        "aliases": [
+            "javascript",
+            "js",
+            "ecmascript",
+            "javascript es6"
+        ],
+        "id": 2
+    },
+    {
+        "skill": "TypeScript",
+        "aliases": [
+            "typescript",
+            "ts"
+        ],
+        "id": 3
+    },
+    {
+        "skill": "Java",
+        "aliases": [
+            "java",
+            "java programming",
+            "jdk"
+        ],
+        "id": 4
+    },
+    {
+        "skill": "C#",
+        "aliases": [
+            "c#",
+            "csharp",
+            ".net c#"
+        ],
+        "id": 5
+    },
+    {
+        "skill": "C++",
+        "aliases": [
+            "c++",
+            "cpp",
+            "cplusplus"
+        ],
+        "id": 6
+    },
+    {
+        "skill": "Go",
+        "aliases": [
+            "go",
+            "golang"
+        ],
+        "id": 7
+    },
+    {
+        "skill": "Dart",
+        "aliases": [
+            "dart",
+            "dart language"
+        ],
+        "id": 8
+    },
+    {
+        "skill": "Flutter",
+        "aliases": [
+            "flutter",
+            "flutter framework",
+            "dart flutter"
+        ],
+        "id": 9
+    },
+    {
+        "skill": "React",
+        "aliases": [
+            "react",
+            "reactjs",
+            "react.js"
+        ],
+        "id": 10
+    },
+    {
+        "skill": "Vue.js",
+        "aliases": [
+            "vue",
+            "vuejs",
+            "vue.js"
+        ],
+        "id": 11
+    },
+    {
+        "skill": "Angular",
+        "aliases": [
+            "angular",
+            "angular framework"
+        ],
+        "id": 12
+    },
+    {
+        "skill": "Node.js",
+        "aliases": [
+            "node",
+            "nodejs",
+            "node.js"
+        ],
+        "id": 13
+    },
+    {
+        "skill": "FastAPI",
+        "aliases": [
+            "fastapi",
+            "fast api"
+        ],
+        "id": 14
+    },
+    {
+        "skill": "Django",
+        "aliases": [
+            "django",
+            "django framework"
+        ],
+        "id": 15
+    },
+    {
+        "skill": "Flask",
+        "aliases": [
+            "flask",
+            "flask framework"
+        ],
+        "id": 16
+    },
+    {
+        "skill": "PostgreSQL",
+        "aliases": [
+            "postgresql",
+            "postgres",
+            "psql",
+            "postgres db",
+            "postgres database"
+        ],
+        "id": 17
+    },
+    {
+        "skill": "MySQL",
+        "aliases": [
+            "mysql",
+            "mysql database"
+        ],
+        "id": 18
+    },
+    {
+        "skill": "MongoDB",
+        "aliases": [
+            "mongodb",
+            "mongo db",
+            "mongo"
+        ],
+        "id": 19
+    },
+    {
+        "skill": "Redis",
+        "aliases": [
+            "redis",
+            "redis cache"
+        ],
+        "id": 20
+    },
+    {
+        "skill": "Docker",
+        "aliases": [
+            "docker",
+            "docker container",
+            "containerization"
+        ],
+        "id": 21
+    },
+    {
+        "skill": "Kubernetes",
+        "aliases": [
+            "kubernetes",
+            "k8s"
+        ],
+        "id": 22
+    },
+    {
+        "skill": "Git",
+        "aliases": [
+            "git",
+            "version control"
+        ],
+        "id": 23
+    },
+    {
+        "skill": "GitHub",
+        "aliases": [
+            "github",
+            "git hub"
+        ],
+        "id": 24
+    },
+    {
+        "skill": "Linux",
+        "aliases": [
+            "linux",
+            "ubuntu",
+            "unix"
+        ],
+        "id": 25
+    },
+    {
+        "skill": "AWS",
+        "aliases": [
+            "aws",
+            "amazon web services"
+        ],
+        "id": 26
+    },
+    {
+        "skill": "Microsoft Azure",
+        "aliases": [
+            "azure",
+            "microsoft azure"
+        ],
+        "id": 27
+    },
+    {
+        "skill": "Google Cloud Platform",
+        "aliases": [
+            "gcp",
+            "google cloud",
+            "google cloud platform"
+        ],
+        "id": 28
+    },
+    {
+        "skill": "Machine Learning",
+        "aliases": [
+            "machine learning",
+            "ml",
+            "machine-learning"
+        ],
+        "id": 29
+    },
+    {
+        "skill": "Deep Learning",
+        "aliases": [
+            "deep learning",
+            "dl"
+        ],
+        "id": 30
+    },
+    {
+        "skill": "Artificial Intelligence",
+        "aliases": [
+            "ai",
+            "artificial intelligence"
+        ],
+        "id": 31
+    },
+    {
+        "skill": "TensorFlow",
+        "aliases": [
+            "tensorflow",
+            "tf"
+        ],
+        "id": 32
+    },
+    {
+        "skill": "PyTorch",
+        "aliases": [
+            "pytorch",
+            "torch"
+        ],
+        "id": 33
+    },
+    {
+        "skill": "SQL",
+        "aliases": [
+            "sql",
+            "structured query language"
+        ],
+        "id": 34
+    },
+    {
+        "skill": "Microsoft Excel",
+        "aliases": [
+            "excel",
+            "ms excel",
+            "microsoft excel"
+        ],
+        "id": 35
+    },
+    {
+        "skill": "Power BI",
+        "aliases": [
+            "power bi",
+            "powerbi"
+        ],
+        "id": 36
+    },
+    {
+        "skill": "MATLAB",
+        "aliases": [
+            "matlab",
+            "mat lab"
+        ],
+        "id": 37
+    },
+    {
+        "skill": "AutoCAD",
+        "aliases": [
+            "autocad",
+            "auto cad"
+        ],
+        "id": 38
+    },
+    {
+        "skill": "SolidWorks",
+        "aliases": [
+            "solidworks",
+            "solid works"
+        ],
+        "id": 39
+    },
+    {
+        "skill": "ANSYS",
+        "aliases": [
+            "ansys",
+            "ansys simulation"
+        ],
+        "id": 40
+    },
+    {
+        "skill": "PLC",
+        "aliases": [
+            "plc",
+            "programmable logic controller"
+        ],
+        "id": 41
+    },
+    {
+        "skill": "SCADA",
+        "aliases": [
+            "scada",
+            "supervisory control and data acquisition"
+        ],
+        "id": 42
+    },
+    {
+        "skill": "Communication",
+        "aliases": [
+            "communication",
+            "communications",
+            "verbal communication"
+        ],
+        "id": 43
+    },
+    {
+        "skill": "Leadership",
+        "aliases": [
+            "leadership",
+            "team leadership"
+        ],
+        "id": 44
+    },
+    {
+        "skill": "Teamwork",
+        "aliases": [
+            "teamwork",
+            "team work",
+            "collaboration"
+        ],
+        "id": 45
+    },
+    {
+        "skill": "Problem Solving",
+        "aliases": [
+            "problem solving",
+            "problem-solving"
+        ],
+        "id": 46
+    },
+    {
+        "skill": "Project Management",
+        "aliases": [
+            "project management",
+            "pm",
+            "project manager"
+        ],
+        "id": 47
+    },
+    {
+        "skill": "Agile",
+        "aliases": [
+            "agile",
+            "agile methodology"
+        ],
+        "id": 48
+    },
+    {
+        "skill": "Scrum",
+        "aliases": [
+            "scrum",
+            "scrum framework"
+        ],
+        "id": 49
+    }
+]

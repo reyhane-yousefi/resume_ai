@@ -1,0 +1,80 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ==========================
+# Virtual Environment
+# ==========================
+.venv/
+venv/
+env/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+*.env
+.env.*
+!.env.example
+
+# ==========================
+# Node / React / Vite
+# ==========================
+node_modules/
+dist/
+.vite/
+.npm/
+*.tsbuildinfo
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Testing
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Type Checking / Lint
+# ==========================
+.mypy_cache/
+.ruff_cache/
+
+# ==========================
+# Alembic Cache
+# ==========================
+alembic/versions/__pycache__/
+alembic/__pycache__/
+
+# ==========================
+# User Uploaded Files
+# ==========================
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.bak

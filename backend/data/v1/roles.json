@@ -1,0 +1,212 @@
+[
+    {
+        "slug": "backend_developer",
+        "category": "software_development",
+        "name": "Backend Developer",
+        "description": "Develops server-ssluge applications, APIs and backend systems.",
+        "id": 1
+    },
+    {
+        "slug": "frontend_developer",
+        "category": "software_development",
+        "name": "Frontend Developer",
+        "description": "Builds user interfaces and client-ssluge applications.",
+        "id": 2
+    },
+    {
+        "slug": "fullstack_developer",
+        "category": "software_development",
+        "name": "Full Stack Developer",
+        "description": "Develops both frontend and backend applications.",
+        "id": 3
+    },
+    {
+        "slug": "mobile_developer",
+        "category": "software_development",
+        "name": "Mobile Developer",
+        "description": "Creates applications for mobile platforms.",
+        "id": 4
+    },
+    {
+        "slug": "software_engineer",
+        "category": "software_development",
+        "name": "Software Engineer",
+        "description": "Designs and develops software solutions.",
+        "id": 5
+    },
+    {
+        "slug": "machine_learning_engineer",
+        "category": "artificial_intelligence",
+        "name": "Machine Learning Engineer",
+        "description": "Builds and deploys machine learning models.",
+        "id": 6
+    },
+    {
+        "slug": "data_scientist",
+        "category": "data_science",
+        "name": "Data Scientist",
+        "description": "Analyzes data and develops predictive models.",
+        "id": 7
+    },
+    {
+        "slug": "data_analyst",
+        "category": "data_science",
+        "name": "Data Analyst",
+        "description": "Analyzes data and creates business insights.",
+        "id": 8
+    },
+    {
+        "slug": "data_engineer",
+        "category": "data_science",
+        "name": "Data Engineer",
+        "description": "Builds data pipelines and data infrastructure.",
+        "id": 9
+    },
+    {
+        "slug": "devops_engineer",
+        "category": "cloud_devops",
+        "name": "DevOps Engineer",
+        "description": "Automates deployment and manages infrastructure.",
+        "id": 10
+    },
+    {
+        "slug": "cloud_engineer",
+        "category": "cloud_devops",
+        "name": "Cloud Engineer",
+        "description": "Designs and manages cloud infrastructure.",
+        "id": 11
+    },
+    {
+        "slug": "security_engineer",
+        "category": "cyber_security",
+        "name": "Security Engineer",
+        "description": "Protects systems and networks from security threats.",
+        "id": 12
+    },
+    {
+        "slug": "computer_engineer",
+        "category": "computer_engineering",
+        "name": "Computer Engineer",
+        "description": "Works with computer hardware and software systems.",
+        "id": 13
+    },
+    {
+        "slug": "electrical_engineer",
+        "category": "electrical_engineering",
+        "name": "Electrical Engineer",
+        "description": "Designs electrical systems and electronic circuits.",
+        "id": 14
+    },
+    {
+        "slug": "mechanical_engineer",
+        "category": "mechanical_engineering",
+        "name": "Mechanical Engineer",
+        "description": "Designs mechanical systems and products.",
+        "id": 15
+    },
+    {
+        "slug": "civil_engineer",
+        "category": "civil_engineering",
+        "name": "Civil Engineer",
+        "description": "Designs infrastructure and construction projects.",
+        "id": 16
+    },
+    {
+        "slug": "industrial_engineer",
+        "category": "industrial_engineering",
+        "name": "Industrial Engineer",
+        "description": "Improves industrial processes and efficiency.",
+        "id": 17
+    },
+    {
+        "slug": "marketing_specialist",
+        "category": "marketing",
+        "name": "Marketing Specialist",
+        "description": "Plans and executes marketing strategies.",
+        "id": 18
+    },
+    {
+        "slug": "digital_marketer",
+        "category": "marketing",
+        "name": "Digital Marketing Specialist",
+        "description": "Manages online marketing campaigns.",
+        "id": 19
+    },
+    {
+        "slug": "seo_specialist",
+        "category": "marketing",
+        "name": "SEO Specialist",
+        "description": "Improves website visibility in search engines.",
+        "id": 20
+    },
+    {
+        "slug": "hr_specialist",
+        "category": "human_resources",
+        "name": "HR Specialist",
+        "description": "Manages recruitment and employee processes.",
+        "id": 21
+    },
+    {
+        "slug": "accountant",
+        "category": "accounting",
+        "name": "Accountant",
+        "description": "Handles financial records and reporting.",
+        "id": 22
+    },
+    {
+        "slug": "financial_analyst",
+        "category": "accounting",
+        "name": "Financial Analyst",
+        "description": "Analyzes financial data and investments.",
+        "id": 23
+    },
+    {
+        "slug": "doctor",
+        "category": "medicine",
+        "name": "Doctor",
+        "description": "Diagnoses and treats patients.",
+        "id": 24
+    },
+    {
+        "slug": "pharmacist",
+        "category": "pharmacy",
+        "name": "Pharmacist",
+        "description": "Works with medications and pharmaceutical services.",
+        "id": 25
+    },
+    {
+        "slug": "teacher",
+        "category": "education",
+        "name": "Teacher",
+        "description": "Provsluges educational instruction.",
+        "id": 26
+    },
+    {
+        "slug": "professor",
+        "category": "education",
+        "name": "Professor",
+        "description": "Conducts academic teaching and research.",
+        "id": 27
+    },
+    {
+        "slug": "ui_ux_designer",
+        "category": "ui_ux_design",
+        "name": "UI/UX Designer",
+        "description": "Designs user interfaces and experiences.",
+        "id": 28
+    },
+    {
+        "slug": "graphic_designer",
+        "category": "ui_ux_design",
+        "name": "Graphic Designer",
+        "description": "Creates visual designs and graphics.",
+        "id": 29
+    },
+    {
+        "slug": "lawyer",
+        "category": "legal_services",
+        "name": "Lawyer",
+        "description": "Provsluges legal advice and representation.",
+        "id": 30
+    }
+]

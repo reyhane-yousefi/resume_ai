@@ -1,0 +1,92 @@
+[
+    {
+        "id": "technology",
+        "name": "Technology",
+        "description": "Software, IT, artificial intelligence, data, cloud computing and digital technology careers."
+    },
+    {
+        "id": "engineering",
+        "name": "Engineering",
+        "description": "Engineering disciplines including computer, electrical, mechanical, civil and industrial engineering."
+    },
+    {
+        "id": "business_management",
+        "name": "Business & Management",
+        "description": "Management, entrepreneurship, operations, strategy and business development careers."
+    },
+    {
+        "id": "finance_accounting",
+        "name": "Finance & Accounting",
+        "description": "Accounting, banking, investment, financial analysis and economic professions."
+    },
+    {
+        "id": "healthcare_medical",
+        "name": "Healthcare & Medical",
+        "description": "Medicine, nursing, pharmacy, dentistry and healthcare professions."
+    },
+    {
+        "id": "education_academia",
+        "name": "Education & Academia",
+        "description": "Teaching, academic research, training and educational services."
+    },
+    {
+        "id": "design_creative",
+        "name": "Design & Creative",
+        "description": "UI/UX design, graphic design, product design, animation and creative careers."
+    },
+    {
+        "id": "marketing_communication",
+        "name": "Marketing & Communication",
+        "description": "Digital marketing, advertising, public relations, content and communication roles."
+    },
+    {
+        "id": "sales_customer_success",
+        "name": "Sales & Customer Success",
+        "description": "Sales, account management, customer relationship and business growth roles."
+    },
+    {
+        "id": "legal_compliance",
+        "name": "Legal & Compliance",
+        "description": "Law, legal consulting, compliance and regulatory professions."
+    },
+    {
+        "id": "manufacturing_industry",
+        "name": "Manufacturing & Industry",
+        "description": "Production, quality control, industrial operations and manufacturing careers."
+    },
+    {
+        "id": "construction_architecture",
+        "name": "Construction & Architecture",
+        "description": "Architecture, construction management, structural engineering and building professions."
+    },
+    {
+        "id": "science_research",
+        "name": "Science & Research",
+        "description": "Scientific research, laboratory work and experimental science careers."
+    },
+    {
+        "id": "hospitality_tourism",
+        "name": "Hospitality & Tourism",
+        "description": "Hotels, tourism management, travel services and hospitality careers."
+    },
+    {
+        "id": "transportation_logistics",
+        "name": "Transportation & Logistics",
+        "description": "Supply chain, logistics, transportation and warehouse management careers."
+    },
+    {
+        "id": "media_entertainment",
+        "name": "Media & Entertainment",
+        "description": "Film, journalism, content creation, gaming and entertainment careers."
+    },
+    {
+        "id": "government_public_service",
+        "name": "Government & Public Service",
+        "description": "Public administration, government operations and social services."
+    },
+    {
+        "id": "agriculture_environment",
+        "name": "Agriculture & Environment",
+        "description": "Agriculture, environmental science, sustainability and natural resources careers."
+    }
+]

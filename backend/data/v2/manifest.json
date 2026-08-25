@@ -1,0 +1,1582 @@
+{
+  "version": "2.0",
+  "root": "v2",
+
+  "rules": {
+    "primary_identifier": "id",
+    "nlp_identifier": "slug",
+    "display_identifier": "name",
+    "ordering": "insertion",
+    "alphabetical_sort": false,
+    "preserve_user_defined_order": true,
+    "do_not_add_unplanned_jobs": true,
+    "do_not_remove_defined_jobs": true
+  },
+
+  "job_structure": {
+    "required_files": [
+      "job.json",
+      "skills.json",
+      "responsibilities.json",
+      "requirements.json"
+    ],
+
+    "required_directories": [
+      "Technologies",
+      "Tools"
+    ],
+
+    "directory_contents": {
+      "Technologies": "*.json",
+      "Tools": "*.json"
+    }
+  },
+
+  "categories": {
+
+    "Engineering": {
+
+      "Computer Engineering": {
+
+        "Software Engineering": [
+          "Software Engineer",
+          "Backend Engineer",
+          "Frontend Engineer",
+          "Full Stack Engineer",
+          "Mobile Engineer",
+          "Embedded Software Engineer"
+        ],
+
+        "Computer Systems": [
+          "Computer Engineer",
+          "Systems Engineer",
+          "Embedded Systems Engineer",
+          "Hardware Engineer"
+        ],
+
+        "Network Engineering": [
+          "Network Engineer",
+          "Network Infrastructure Engineer",
+          "Network Systems Engineer"
+        ],
+
+        "Embedded Systems": [],
+        "Computer Hardware": [],
+        "Computer Networks": [],
+        "Telecommunications": []
+      },
+
+      "Electrical Engineering": {
+
+        "Electrical Engineering": [
+          "Electrical Engineer"
+        ],
+
+        "Electronics": [
+          "Electronics Engineer"
+        ],
+
+        "Power Systems": [
+          "Power Systems Engineer"
+        ],
+
+        "Control Systems": [
+          "Control Systems Engineer"
+        ],
+
+        "Instrumentation": [
+          "Instrumentation Engineer"
+        ],
+
+        "Telecommunications": []
+      },
+
+      "Mechanical Engineering": {
+
+        "Mechanical Engineering": [
+          "Mechanical Engineer"
+        ],
+
+        "Mechanical Design": [
+          "Design Engineer",
+          "Mechanical Design Engineer"
+        ],
+
+        "Manufacturing": [
+          "Manufacturing Engineer"
+        ],
+
+        "Thermal": [
+          "Thermal Engineer"
+        ],
+
+        "Automotive": [],
+        "Robotics": [],
+        "HVAC": [],
+        "Maintenance": []
+      },
+
+      "Civil Engineering": {
+
+        "Civil Engineering": [
+          "Civil Engineer"
+        ],
+
+        "Structural": [
+          "Structural Engineer"
+        ],
+
+        "Geotechnical": [
+          "Geotechnical Engineer"
+        ],
+
+        "Transportation": [
+          "Transportation Engineer"
+        ],
+
+        "Water Resources": [
+          "Water Resources Engineer"
+        ],
+
+        "Construction": [],
+        "Environmental": []
+      },
+
+      "Chemical Engineering": {
+
+        "Chemical Engineering": [
+          "Chemical Engineer"
+        ],
+
+        "Process Engineering": [
+          "Process Engineer"
+        ],
+
+        "Process Design": [
+          "Process Design Engineer"
+        ],
+
+        "Chemical Processes": [
+          "Chemical Process Engineer"
+        ],
+
+        "Production": []
+      },
+
+      "Industrial Engineering": {
+
+        "Industrial Engineering": [
+          "Industrial Engineer"
+        ],
+
+        "Operations": [
+          "Operations Engineer"
+        ],
+
+        "Manufacturing Systems": [
+          "Manufacturing Systems Engineer"
+        ],
+
+        "Quality Engineering": [
+          "Quality Engineer"
+        ],
+
+        "Process Improvement": [],
+        "Operations Research": []
+      },
+
+      "Aerospace Engineering": {
+
+        "Aerospace Engineering": [
+          "Aerospace Engineer"
+        ],
+
+        "Aeronautical Engineering": [
+          "Aeronautical Engineer"
+        ],
+
+        "Flight Systems": [
+          "Flight Systems Engineer"
+        ],
+
+        "Propulsion": [
+          "Propulsion Engineer"
+        ],
+
+        "Aircraft": [],
+        "Avionics": [],
+        "Space Systems": []
+      },
+
+      "Biomedical Engineering": {
+
+        "Biomedical Engineering": [
+          "Biomedical Engineer"
+        ],
+
+        "Clinical Engineering": [
+          "Clinical Engineer"
+        ],
+
+        "Medical Devices": [
+          "Medical Device Engineer"
+        ],
+
+        "Bioengineering": [
+          "Bioengineering Specialist"
+        ],
+
+        "Biomaterials": []
+      },
+
+      "Environmental Engineering": {
+
+        "Environmental Engineering": [
+          "Environmental Engineer"
+        ],
+
+        "Water Treatment": [
+          "Water Treatment Engineer"
+        ],
+
+        "Waste Management": [
+          "Waste Management Engineer"
+        ],
+
+        "Environmental Systems": [
+          "Environmental Systems Engineer"
+        ],
+
+        "Water & Wastewater": []
+      },
+
+      "Materials Engineering": {
+
+        "Materials Engineering": [
+          "Materials Engineer"
+        ],
+
+        "Metallurgy": [
+          "Metallurgical Engineer"
+        ],
+
+        "Materials Science": [
+          "Materials Scientist"
+        ],
+
+        "Materials Processing": [
+          "Materials Process Engineer"
+        ],
+
+        "Polymers": [],
+        "Composites": []
+      },
+
+      "Petroleum & Gas Engineering": {
+
+        "Petroleum Engineering": [
+          "Petroleum Engineer"
+        ],
+
+        "Drilling Engineering": [
+          "Drilling Engineer"
+        ],
+
+        "Reservoir Engineering": [
+          "Reservoir Engineer"
+        ],
+
+        "Production Engineering": [
+          "Production Engineer"
+        ],
+
+        "Pipeline Engineering": [
+          "Pipeline Engineer"
+        ],
+
+        "Oil & Gas Processing": [
+          "Oil & Gas Process Engineer"
+        ]
+      }
+    },
+
+    "Information Technology": {
+
+      "IT Support": [
+        "IT Support Specialist",
+        "IT Support Technician",
+        "Help Desk Specialist",
+        "Help Desk Technician",
+        "Desktop Support Technician"
+      ],
+
+      "Systems Administration": [
+        "Systems Administrator",
+        "Linux Administrator",
+        "Windows Administrator",
+        "Systems Specialist"
+      ],
+
+      "Network Engineering": [
+        "Network Administrator",
+        "Network Specialist",
+        "Network Operations Specialist"
+      ],
+
+      "Cybersecurity": [
+        "Cybersecurity Analyst",
+        "Cybersecurity Specialist",
+        "Information Security Analyst",
+        "Security Engineer",
+        "Security Operations Analyst"
+      ],
+
+      "Cloud Computing": [
+        "Cloud Administrator",
+        "Cloud Specialist",
+        "Cloud Infrastructure Specialist"
+      ],
+
+      "Database Administration": [
+        "Database Administrator",
+        "Database Specialist",
+        "Database Support Specialist"
+      ],
+
+      "IT Service Management": [
+        "IT Service Manager",
+        "IT Service Desk Manager",
+        "IT Service Management Specialist"
+      ],
+
+      "IT Management": [
+        "IT Manager",
+        "IT Project Manager",
+        "IT Operations Manager"
+      ]
+    },
+
+    "Data & AI": {
+
+      "Data Analysis": [
+        "Data Analyst",
+        "Business Intelligence Analyst",
+        "BI Specialist",
+        "Reporting Analyst"
+      ],
+
+      "Data Science": [
+        "Data Scientist",
+        "Applied Data Scientist",
+        "Data Science Specialist"
+      ],
+
+      "Machine Learning": [
+        "Machine Learning Engineer",
+        "ML Researcher",
+        "MLOps Engineer",
+        "Machine Learning Specialist"
+      ],
+
+      "Artificial Intelligence": [
+        "AI Engineer",
+        "AI Specialist",
+        "AI Researcher",
+        "AI Solutions Specialist"
+      ],
+
+      "Data Engineering": [
+        "Data Engineer",
+        "Data Platform Engineer",
+        "Analytics Engineer",
+        "ETL Developer"
+      ],
+
+      "Data Architecture": [
+        "Data Architect",
+        "Data Modeling Specialist"
+      ],
+
+      "Database & Data Management": [
+        "Data Management Specialist",
+        "Database Developer",
+        "Data Governance Specialist"
+      ],
+
+      "Business Intelligence": [
+        "BI Developer",
+        "BI Consultant",
+        "BI Manager"
+      ]
+    },
+
+    "Business & Management": {
+
+      "Business Administration": [
+        "Business Administrator",
+        "Business Coordinator",
+        "Business Operations Specialist"
+      ],
+
+      "Business Development": [
+        "Business Development Specialist",
+        "Business Development Manager",
+        "Partnership Manager"
+      ],
+
+      "Management": [
+        "General Manager",
+        "Operations Manager",
+        "Department Manager",
+        "Management Consultant"
+      ],
+
+      "Project Management": [
+        "Project Manager",
+        "Project Coordinator",
+        "Program Manager"
+      ],
+
+      "Product Management": [
+        "Product Manager",
+        "Product Owner",
+        "Product Operations Manager"
+      ],
+
+      "Strategy & Consulting": [
+        "Business Consultant",
+        "Strategy Consultant",
+        "Business Analyst"
+      ],
+
+      "Management Support": [
+        "Management Assistant",
+        "Executive Coordinator",
+        "Business Support Specialist"
+      ]
+    },
+
+    "Finance & Accounting": {
+
+      "Accounting": [
+        "Accountant",
+        "Senior Accountant",
+        "Accounting Specialist",
+        "Accounts Payable Specialist",
+        "Accounts Receivable Specialist",
+        "Payroll Accountant"
+      ],
+
+      "Audit": [
+        "Auditor",
+        "Internal Auditor",
+        "External Auditor",
+        "Audit Associate"
+      ],
+
+      "Financial Analysis": [
+        "Financial Analyst",
+        "Senior Financial Analyst",
+        "Financial Planning & Analysis Analyst"
+      ],
+
+      "Financial Planning & Analysis": [
+        "FP&A Analyst",
+        "FP&A Specialist",
+        "FP&A Manager"
+      ],
+
+      "Banking & Financial Services": [
+        "Banking Specialist",
+        "Credit Analyst",
+        "Loan Officer",
+        "Financial Services Specialist"
+      ],
+
+      "Investment & Asset Management": [
+        "Investment Analyst",
+        "Portfolio Analyst",
+        "Investment Associate",
+        "Asset Management Specialist"
+      ],
+
+      "Risk Management": [
+        "Risk Analyst",
+        "Risk Specialist",
+        "Risk Manager"
+      ],
+
+      "Tax": [
+        "Tax Accountant",
+        "Tax Analyst",
+        "Tax Specialist"
+      ],
+
+      "Treasury": [
+        "Treasury Analyst",
+        "Treasury Specialist",
+        "Treasury Manager"
+      ],
+
+      "Insurance": [
+        "Insurance Underwriter",
+        "Insurance Analyst",
+        "Claims Specialist"
+      ],
+
+      "Actuarial": [
+        "Actuary",
+        "Actuarial Analyst",
+        "Actuarial Specialist"
+      ]
+    },
+
+    "Human Resources": {
+
+      "HR Management": [
+        "HR Manager",
+        "HR Coordinator",
+        "HR Generalist"
+      ],
+
+      "Recruitment": [
+        "Recruiter",
+        "Technical Recruiter",
+        "Talent Acquisition Specialist",
+        "Recruitment Coordinator"
+      ],
+
+      "HR Operations": [
+        "HR Operations Specialist",
+        "HR Administrator",
+        "HR Assistant"
+      ],
+
+      "HR Business Partnership": [
+        "HR Business Partner",
+        "Senior HR Business Partner"
+      ],
+
+      "Learning & Development": [
+        "Learning & Development Specialist",
+        "Training Coordinator",
+        "Training Specialist"
+      ],
+
+      "Compensation & Benefits": [
+        "Compensation Analyst",
+        "Benefits Specialist",
+        "Payroll Specialist"
+      ],
+
+      "Employee Relations": [
+        "Employee Relations Specialist",
+        "Employee Relations Manager"
+      ],
+
+      "People Analytics": [
+        "People Analytics Specialist",
+        "People Analytics Analyst"
+      ]
+    },
+
+    "Healthcare & Medical": {
+
+      "Nursing": [
+        "Registered Nurse",
+        "Licensed Practical Nurse",
+        "Nurse Practitioner",
+        "Nursing Assistant"
+      ],
+
+      "Physicians": [
+        "General Practitioner",
+        "Internal Medicine Physician",
+        "Emergency Medicine Physician",
+        "Surgeon",
+        "Pediatrician",
+        "Psychiatrist",
+        "Anesthesiologist",
+        "Specialist Physician"
+      ],
+
+      "Pharmacy": [
+        "Pharmacist",
+        "Pharmacy Technician",
+        "Pharmacy Assistant"
+      ],
+
+      "Dentistry": [
+        "Dentist",
+        "Dental Hygienist",
+        "Dental Assistant"
+      ],
+
+      "Allied Health": [
+        "Physiotherapist",
+        "Occupational Therapist",
+        "Speech Therapist",
+        "Respiratory Therapist"
+      ],
+
+      "Medical Laboratory": [
+        "Medical Laboratory Scientist",
+        "Laboratory Technician",
+        "Laboratory Assistant"
+      ],
+
+      "Medical Imaging": [
+        "Radiologic Technologist",
+        "MRI Technologist",
+        "CT Technologist",
+        "Ultrasound Technologist"
+      ],
+
+      "Mental Health": [
+        "Clinical Psychologist",
+        "Mental Health Counselor",
+        "Behavioral Health Specialist"
+      ],
+
+      "Healthcare Administration": [
+        "Healthcare Administrator",
+        "Medical Office Manager",
+        "Medical Receptionist",
+        "Healthcare Coordinator"
+      ],
+
+      "Medical Research": [
+        "Clinical Research Associate",
+        "Clinical Research Coordinator",
+        "Clinical Research Scientist"
+      ]
+    },
+
+    "Science & Research": {
+
+      "Biological Sciences": [
+        "Biologist",
+        "Microbiologist",
+        "Molecular Biologist",
+        "Biotechnologist"
+      ],
+
+      "Chemistry": [
+        "Chemist",
+        "Analytical Chemist",
+        "Laboratory Scientist"
+      ],
+
+      "Physics": [
+        "Physicist",
+        "Research Physicist",
+        "Applied Physicist"
+      ],
+
+      "Environmental Science": [
+        "Environmental Scientist",
+        "Environmental Analyst",
+        "Environmental Specialist"
+      ],
+
+      "Geoscience": [
+        "Geologist",
+        "Geophysicist",
+        "Geological Technician"
+      ],
+
+      "Research & Development": [
+        "Research Scientist",
+        "Research Associate",
+        "Research Assistant",
+        "R&D Specialist"
+      ],
+
+      "Laboratory Science": [
+        "Laboratory Scientist",
+        "Laboratory Technician",
+        "Laboratory Specialist"
+      ]
+    },
+
+    "Education": {
+
+      "Teaching": [
+        "Elementary School Teacher",
+        "Secondary School Teacher",
+        "High School Teacher",
+        "Subject Teacher"
+      ],
+
+      "Higher Education": [
+        "University Lecturer",
+        "Assistant Professor",
+        "Associate Professor",
+        "Professor"
+      ],
+
+      "Special Education": [
+        "Special Education Teacher",
+        "Special Education Specialist",
+        "Learning Support Specialist"
+      ],
+
+      "Early Childhood Education": [
+        "Preschool Teacher",
+        "Early Childhood Educator",
+        "Childcare Educator"
+      ],
+
+      "Educational Support": [
+        "Teaching Assistant",
+        "Teacher Assistant",
+        "Education Coordinator"
+      ],
+
+      "Academic & Student Services": [
+        "Academic Advisor",
+        "Student Services Coordinator",
+        "Admissions Officer"
+      ],
+
+      "Educational Administration": [
+        "School Administrator",
+        "Academic Coordinator",
+        "Education Manager"
+      ],
+
+      "Training & Instruction": [
+        "Corporate Trainer",
+        "Technical Trainer",
+        "Instructional Designer"
+      ],
+
+      "Curriculum & Learning": [
+        "Curriculum Developer",
+        "Curriculum Specialist",
+        "Learning Designer"
+      ]
+    },
+
+    "Media & Communication": {
+
+      "Journalism": [
+        "Journalist",
+        "News Reporter",
+        "News Editor",
+        "Copy Editor"
+      ],
+
+      "Content & Editorial": [
+        "Content Writer",
+        "Content Editor",
+        "Technical Writer",
+        "Editorial Specialist"
+      ],
+
+      "Communications": [
+        "Communications Specialist",
+        "Communications Manager",
+        "Internal Communications Specialist",
+        "Corporate Communications Specialist"
+      ],
+
+      "Public Relations": [
+        "Public Relations Specialist",
+        "Public Relations Manager",
+        "Media Relations Specialist"
+      ],
+
+      "Broadcasting": [
+        "Broadcast Journalist",
+        "Producer",
+        "Video Producer",
+        "Broadcast Technician"
+      ],
+
+      "Film & Video": [
+        "Video Editor",
+        "Film Editor",
+        "Video Producer",
+        "Production Coordinator"
+      ],
+
+      "Publishing": [
+        "Editor",
+        "Publishing Coordinator",
+        "Publishing Specialist"
+      ]
+    },
+
+    "Marketing": {
+      "Marketing Management": [],
+      "Digital Marketing": [],
+      "Content Marketing": [],
+      "Social Media": [],
+      "Brand Marketing": [],
+      "Market Research": [],
+      "Advertising": []
+    },
+
+    "Customer Service": {
+
+      "Customer Support": [
+        "Customer Service Representative",
+        "Customer Support Specialist",
+        "Customer Support Agent",
+        "Technical Support Representative"
+      ],
+
+      "Customer Success": [
+        "Customer Success Manager",
+        "Customer Success Specialist",
+        "Customer Success Associate"
+      ],
+
+      "Call Center": [
+        "Call Center Representative",
+        "Call Center Agent",
+        "Call Center Supervisor"
+      ],
+
+      "Help Desk": [
+        "Help Desk Specialist",
+        "Help Desk Technician"
+      ],
+
+      "Client Services": [
+        "Client Services Specialist",
+        "Client Services Coordinator",
+        "Client Services Manager"
+      ]
+    },
+
+    "Administration & Office": {
+
+      "Administrative Support": [
+        "Administrative Assistant",
+        "Administrative Coordinator",
+        "Office Assistant",
+        "Administrative Specialist"
+      ],
+
+      "Executive Support": [
+        "Executive Assistant",
+        "Executive Coordinator",
+        "Personal Assistant"
+      ],
+
+      "Office Management": [
+        "Office Manager",
+        "Office Coordinator",
+        "Office Administrator"
+      ],
+
+      "Reception & Front Desk": [
+        "Receptionist",
+        "Front Desk Coordinator",
+        "Front Desk Receptionist"
+      ],
+
+      "Data Entry & Records": [
+        "Data Entry Specialist",
+        "Records Clerk",
+        "Document Control Specialist"
+      ],
+
+      "Facilities Administration": [
+        "Facilities Coordinator",
+        "Facilities Administrator",
+        "Workplace Coordinator"
+      ]
+    },
+
+    "Operations & Supply Chain": {
+
+      "Operations Management": [
+        "Operations Manager",
+        "Operations Coordinator",
+        "Operations Specialist"
+      ],
+
+      "Supply Chain": [
+        "Supply Chain Manager",
+        "Supply Chain Analyst",
+        "Supply Chain Specialist"
+      ],
+
+      "Procurement & Purchasing": [
+        "Procurement Specialist",
+        "Procurement Manager",
+        "Purchasing Specialist",
+        "Purchasing Manager"
+      ],
+
+      "Logistics": [
+        "Logistics Coordinator",
+        "Logistics Manager",
+        "Logistics Specialist"
+      ],
+
+      "Inventory & Warehouse": [
+        "Inventory Specialist",
+        "Inventory Manager",
+        "Warehouse Manager",
+        "Warehouse Coordinator"
+      ],
+
+      "Quality & Process Improvement": [
+        "Quality Specialist",
+        "Quality Manager",
+        "Process Improvement Specialist",
+        "Continuous Improvement Specialist"
+      ],
+
+      "Planning": [
+        "Demand Planner",
+        "Supply Planner",
+        "Production Planner"
+      ]
+    },
+
+    "Architecture & Construction": {
+
+      "Architecture": [
+        "Architect",
+        "Architectural Designer",
+        "Architectural Technologist",
+        "BIM Architect"
+      ],
+
+      "Construction Management": [
+        "Construction Manager",
+        "Construction Project Manager",
+        "Construction Coordinator",
+        "Site Manager"
+      ],
+
+      "Site & Field Operations": [
+        "Site Engineer",
+        "Site Supervisor",
+        "Field Engineer",
+        "Site Coordinator"
+      ],
+
+      "Quantity Surveying & Cost": [
+        "Quantity Surveyor",
+        "Cost Estimator",
+        "Cost Engineer"
+      ],
+
+      "Building Services": [
+        "MEP Engineer",
+        "Building Services Engineer",
+        "Building Services Coordinator"
+      ],
+
+      "Drafting & BIM": [
+        "CAD Technician",
+        "CAD Designer",
+        "BIM Modeler",
+        "BIM Coordinator"
+      ]
+    },
+
+    "Manufacturing": {
+
+      "Production": [
+        "Production Manager",
+        "Production Supervisor",
+        "Production Coordinator"
+      ],
+
+      "Manufacturing Engineering": [
+        "Manufacturing Engineer",
+        "Process Engineer",
+        "Manufacturing Technician"
+      ],
+
+      "Quality Control": [
+        "Quality Control Inspector",
+        "Quality Control Technician",
+        "Quality Engineer",
+        "Quality Manager"
+      ],
+
+      "Maintenance": [
+        "Maintenance Manager",
+        "Maintenance Technician",
+        "Maintenance Engineer",
+        "Maintenance Supervisor"
+      ],
+
+      "Automation & Robotics": [
+        "Automation Engineer",
+        "Automation Technician",
+        "Robotics Engineer",
+        "Robotics Technician"
+      ],
+
+      "Manufacturing Operations": [
+        "Manufacturing Specialist",
+        "Manufacturing Supervisor",
+        "Manufacturing Coordinator"
+      ],
+
+      "Health & Safety": [
+        "Health & Safety Specialist",
+        "Safety Engineer",
+        "Safety Coordinator"
+      ]
+    },
+
+    "Skilled Trades": {
+
+      "Electrical Trades": [
+        "Electrician",
+        "Industrial Electrician",
+        "Electrical Technician",
+        "Electrical Installer",
+        "Electrical Maintenance Technician"
+      ],
+
+      "Plumbing & Pipefitting": [
+        "Plumber",
+        "Pipefitter",
+        "Plumbing Technician",
+        "Steamfitter",
+        "Sprinkler Fitter"
+      ],
+
+      "Welding & Fabrication": [
+        "Welder",
+        "Welding Technician",
+        "Fabricator",
+        "Structural Welder",
+        "Welding Inspector"
+      ],
+
+      "HVAC & Refrigeration": [
+        "HVAC Technician",
+        "HVAC Installer",
+        "Refrigeration Technician",
+        "HVAC Service Technician",
+        "HVAC Maintenance Technician"
+      ],
+
+      "Automotive Trades": [
+        "Automotive Technician",
+        "Automotive Mechanic",
+        "Diesel Mechanic",
+        "Auto Body Technician",
+        "Automotive Painter",
+        "Automotive Service Technician"
+      ],
+
+      "Carpentry & Woodworking": [
+        "Carpenter",
+        "Finish Carpenter",
+        "Cabinet Maker",
+        "Woodworker",
+        "Furniture Maker"
+      ],
+
+      "Machining & Metalworking": [
+        "CNC Machinist",
+        "Machinist",
+        "CNC Operator",
+        "Tool & Die Maker",
+        "Metal Fabricator",
+        "Machine Operator"
+      ],
+
+      "Machinery & Heavy Equipment": [
+        "Heavy Equipment Technician",
+        "Heavy Equipment Mechanic",
+        "Machinery Technician",
+        "Equipment Operator",
+        "Crane Operator",
+        "Forklift Operator"
+      ],
+
+      "Industrial Maintenance": [
+        "Industrial Maintenance Technician",
+        "Maintenance Mechanic",
+        "Millwright",
+        "Mechanical Maintenance Technician"
+      ],
+
+      "Sheet Metal & Metal Trades": [
+        "Sheet Metal Worker",
+        "Metal Worker",
+        "Ironworker",
+        "Structural Steel Worker"
+      ],
+
+      "Construction Trades": [
+        "Mason",
+        "Bricklayer",
+        "Concrete Finisher",
+        "Roofer",
+        "Flooring Installer",
+        "Drywall Installer",
+        "Tile Installer"
+      ],
+
+      "Painting & Finishing": [
+        "Painter",
+        "Industrial Painter",
+        "Spray Painter",
+        "Finishing Technician"
+      ],
+
+      "Glass & Glazing": [
+        "Glazier",
+        "Glass Installer",
+        "Glass Technician"
+      ],
+
+      "Elevator & Escalator": [
+        "Elevator Technician",
+        "Elevator Mechanic",
+        "Elevator Installer"
+      ],
+
+      "Fire & Security Systems": [
+        "Fire Alarm Technician",
+        "Fire Protection Technician",
+        "Security Systems Technician",
+        "Access Control Technician"
+      ],
+
+      "Telecommunications Trades": [
+        "Telecommunications Technician",
+        "Fiber Optic Technician",
+        "Cable Technician",
+        "Network Cabling Technician"
+      ],
+
+      "Aviation Maintenance": [
+        "Aircraft Maintenance Technician",
+        "Aircraft Mechanic",
+        "Avionics Technician"
+      ],
+
+      "Marine Trades": [
+        "Marine Technician",
+        "Marine Mechanic",
+        "Boat Technician"
+      ],
+
+      "Landscaping & Grounds": [
+        "Landscaper",
+        "Landscape Technician",
+        "Grounds Maintenance Worker",
+        "Arborist"
+      ]
+    },
+
+    "Transportation & Logistics": {
+
+      "Freight & Shipping": [
+        "Freight Coordinator",
+        "Freight Forwarding Specialist",
+        "Shipping Coordinator",
+        "Shipping Specialist"
+      ],
+
+      "Trucking & Delivery": [
+        "Truck Driver",
+        "Delivery Driver",
+        "Delivery Coordinator",
+        "Trucking Dispatcher"
+      ],
+
+      "Fleet Management": [
+        "Fleet Manager",
+        "Fleet Coordinator",
+        "Fleet Administrator"
+      ],
+
+      "Dispatch & Routing": [
+        "Dispatcher",
+        "Transportation Dispatcher",
+        "Route Planner"
+      ],
+
+      "Aviation": [
+        "Commercial Pilot",
+        "Private Pilot",
+        "Flight Dispatcher",
+        "Ground Operations Specialist"
+      ],
+
+      "Maritime & Shipping": [
+        "Deck Officer",
+        "Marine Operations Specialist",
+        "Port Operations Coordinator"
+      ],
+
+      "Rail Transportation": [
+        "Train Operator",
+        "Railway Technician",
+        "Rail Operations Coordinator"
+      ]
+    },
+
+    "Hospitality & Tourism": {
+
+      "Hotels & Accommodation": [
+        "Hotel Manager",
+        "Front Desk Agent",
+        "Front Office Manager",
+        "Reservations Agent",
+        "Guest Relations Specialist"
+      ],
+
+      "Food & Beverage": [
+        "Restaurant Manager",
+        "Restaurant Supervisor",
+        "Server",
+        "Bartender",
+        "Host / Hostess"
+      ],
+
+      "Culinary": [
+        "Executive Chef",
+        "Sous Chef",
+        "Chef de Partie",
+        "Line Cook",
+        "Pastry Chef"
+      ],
+
+      "Housekeeping": [
+        "Housekeeping Manager",
+        "Housekeeping Supervisor",
+        "Housekeeper"
+      ],
+
+      "Travel & Tourism": [
+        "Travel Consultant",
+        "Travel Agent",
+        "Tour Operator",
+        "Tour Coordinator"
+      ],
+
+      "Events": [
+        "Event Manager",
+        "Event Coordinator",
+        "Event Planner"
+      ],
+
+      "Recreation & Leisure": [
+        "Recreation Coordinator",
+        "Activities Coordinator",
+        "Guest Activities Specialist"
+      ]
+    },
+
+    "Retail": {
+
+      "Store Operations": [
+        "Store Manager",
+        "Assistant Store Manager",
+        "Store Supervisor",
+        "Store Associate"
+      ],
+
+      "Sales & Customer Service": [
+        "Retail Sales Associate",
+        "Sales Associate",
+        "Customer Service Associate",
+        "Cashier"
+      ],
+
+      "Merchandising": [
+        "Merchandiser",
+        "Visual Merchandiser",
+        "Merchandise Coordinator"
+      ],
+
+      "E-commerce": [
+        "E-commerce Specialist",
+        "E-commerce Coordinator",
+        "E-commerce Manager"
+      ],
+
+      "Buying & Planning": [
+        "Buyer",
+        "Assistant Buyer",
+        "Merchandise Planner",
+        "Retail Planner"
+      ],
+
+      "Inventory & Stock": [
+        "Stock Associate",
+        "Inventory Associate",
+        "Inventory Specialist"
+      ],
+
+      "Retail Operations": [
+        "Retail Operations Manager",
+        "Retail Operations Specialist",
+        "Loss Prevention Specialist"
+      ]
+    },
+
+    "Agriculture & Environment": {
+
+      "Agriculture": [
+        "Farm Manager",
+        "Agricultural Specialist",
+        "Agricultural Technician",
+        "Agronomist",
+        "Agricultural Consultant"
+      ],
+
+      "Horticulture": [
+        "Horticulturist",
+        "Horticulture Technician",
+        "Nursery Manager"
+      ],
+
+      "Animal & Livestock": [
+        "Livestock Manager",
+        "Animal Care Technician",
+        "Dairy Farm Manager",
+        "Poultry Farm Manager"
+      ],
+
+      "Forestry": [
+        "Forester",
+        "Forestry Technician",
+        "Forest Ranger"
+      ],
+
+      "Environmental Management": [
+        "Environmental Specialist",
+        "Environmental Consultant",
+        "Environmental Technician",
+        "Sustainability Specialist"
+      ],
+
+      "Conservation & Wildlife": [
+        "Conservation Specialist",
+        "Wildlife Biologist",
+        "Wildlife Technician"
+      ],
+
+      "Water & Natural Resources": [
+        "Water Resources Specialist",
+        "Water Quality Technician",
+        "Natural Resources Specialist"
+      ],
+
+      "Food & Agricultural Science": [
+        "Food Scientist",
+        "Food Technologist",
+        "Agricultural Researcher"
+      ]
+    },
+
+    "Government & Public Services": {
+
+      "Public Administration": [
+        "Public Administration Specialist",
+        "Government Program Coordinator",
+        "Policy Analyst",
+        "Public Affairs Specialist"
+      ],
+
+      "Government Operations": [
+        "Government Operations Specialist",
+        "Government Program Analyst",
+        "Administrative Officer",
+        "Government Services Coordinator"
+      ],
+
+      "Public Finance": [
+        "Budget Analyst",
+        "Government Accountant",
+        "Public Finance Specialist"
+      ],
+
+      "Public Policy & Research": [
+        "Policy Researcher",
+        "Policy Analyst",
+        "Research Analyst"
+      ],
+
+      "Social & Community Services": [
+        "Social Services Specialist",
+        "Community Services Coordinator",
+        "Social Program Coordinator",
+        "Case Worker"
+      ],
+
+      "Public Health Services": [
+        "Public Health Specialist",
+        "Public Health Coordinator",
+        "Health Program Coordinator"
+      ],
+
+      "Regulatory & Inspection Services": [
+        "Regulatory Specialist",
+        "Compliance Inspector",
+        "Government Inspector",
+        "Licensing Specialist"
+      ]
+    },
+
+    "Security & Safety": {
+
+      "Security Services": [
+        "Security Guard",
+        "Security Officer",
+        "Security Supervisor",
+        "Security Manager"
+      ],
+
+      "Corporate Security": [
+        "Corporate Security Specialist",
+        "Corporate Security Manager",
+        "Security Operations Specialist"
+      ],
+
+      "Cybersecurity": [
+        "Cybersecurity Analyst",
+        "Security Engineer",
+        "Information Security Specialist"
+      ],
+
+      "Fire Safety": [
+        "Fire Safety Officer",
+        "Fire Safety Specialist",
+        "Fire Inspector"
+      ],
+
+      "Emergency & Safety": [
+        "Safety Officer",
+        "Safety Specialist",
+        "Emergency Management Specialist",
+        "Emergency Response Coordinator"
+      ],
+
+      "Occupational Health & Safety": [
+        "Occupational Health & Safety Specialist",
+        "Health & Safety Officer",
+        "Safety Coordinator"
+      ]
+    },
+
+    "Real Estate": {
+
+      "Real Estate Sales": [
+        "Real Estate Agent",
+        "Real Estate Sales Associate",
+        "Real Estate Broker",
+        "Leasing Agent"
+      ],
+
+      "Property Management": [
+        "Property Manager",
+        "Assistant Property Manager",
+        "Property Administrator",
+        "Property Coordinator"
+      ],
+
+      "Real Estate Analysis": [
+        "Real Estate Analyst",
+        "Real Estate Investment Analyst",
+        "Real Estate Research Analyst"
+      ],
+
+      "Real Estate Finance": [
+        "Mortgage Specialist",
+        "Mortgage Loan Officer",
+        "Mortgage Underwriter"
+      ],
+
+      "Valuation & Appraisal": [
+        "Real Estate Appraiser",
+        "Property Valuation Analyst",
+        "Valuation Specialist"
+      ],
+
+      "Commercial Real Estate": [
+        "Commercial Real Estate Specialist",
+        "Commercial Property Manager",
+        "Commercial Leasing Specialist"
+      ],
+
+      "Real Estate Operations": [
+        "Real Estate Coordinator",
+        "Transaction Coordinator",
+        "Real Estate Operations Specialist"
+      ]
+    },
+
+    "Legal": {},
+    "Sales": {},
+    "Design & Creative": {}
+  },
+
+  "job_directory_template": {
+    "files": [
+      "job.json",
+      "skills.json",
+      "responsibilities.json",
+      "requirements.json"
+    ],
+
+    "directories": {
+      "Technologies": {
+        "file_pattern": "*.json"
+      },
+
+      "Tools": {
+        "file_pattern": "*.json"
+      }
+    }
+  },
+
+  "technology_policy": {
+    "scope": "job_specific",
+    "shared_list": false,
+    "file_extension": ".json",
+    "examples": [
+      "Python.json",
+      "Java.json",
+      "JavaScript.json",
+      "TypeScript.json",
+      "SQL.json",
+      "PostgreSQL.json"
+    ]
+  },
+
+  "tool_policy": {
+    "scope": "job_specific",
+    "shared_list": false,
+    "file_extension": ".json",
+    "examples": [
+      "Git.json",
+      "GitHub.json",
+      "Docker.json",
+      "Kubernetes.json",
+      "Postman.json",
+      "Jira.json"
+    ]
+  },
+
+  "seed_order": [
+    "categories",
+    "domains",
+    "jobs",
+    "job",
+    "skills",
+    "technologies",
+    "tools",
+    "responsibilities",
+    "requirements"
+  ]
+}

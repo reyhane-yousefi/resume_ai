@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Technology",
+        "description": "Technology jobs"
+    },
+    {
+        "name": "Engineering",
+        "description": "Engineering jobs"
+    },
+    {
+        "name": "Business",
+        "description": "Business jobs"
+    },
+    {
+        "name": "Healthcare",
+        "description": "Healthcare jobs"
+    }
+]

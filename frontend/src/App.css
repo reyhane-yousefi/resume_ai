@@ -1,0 +1,479 @@
+/* GLOBAL*/
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+/*APP*/
+
+.app-container {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a 0%,
+            #1e293b 50%,
+            #334155 100%
+        );
+
+    color: #ffffff;
+
+    font-family:
+        Inter,
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* HEADER*/
+
+.app-header {
+    width: 100%;
+
+    padding: 24px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.app-logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+/* LANGUAGE SWITCHER*/
+
+.language-switcher {
+    display: flex;
+
+    gap: 4px;
+
+    padding: 4px;
+
+    border-radius: 8px;
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.15);
+}
+
+.language-button {
+    border: none;
+
+    cursor: pointer;
+
+    color: #ffffff;
+
+    background: transparent;
+
+    padding: 7px 10px;
+
+    border-radius: 6px;
+
+    font-weight: 600;
+
+    font-family: inherit;
+}
+
+.language-button.active {
+    color: #0f172a;
+
+    background: #ffffff;
+}
+
+
+/* HEADER BUTTONS*/
+
+.header-login {
+    text-decoration: none;
+
+    color: #ffffff;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.25);
+}
+
+.header-register {
+    text-decoration: none;
+
+    color: #0f172a;
+
+    background: #ffffff;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+}
+
+
+/* MAIN*/
+
+.app-main {
+    flex: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 60px 7%;
+}
+
+.hero-content {
+    width: 100%;
+
+    max-width: 900px;
+
+    text-align: center;
+}
+
+
+/* HERO*/
+
+.hero-badge {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    margin-bottom: 24px;
+
+    border-radius: 999px;
+
+    background:
+        rgba(255, 255, 255, 0.1);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.15);
+
+    font-size: 14px;
+}
+
+.hero-title {
+    font-size:
+        clamp(42px, 7vw, 72px);
+
+    line-height: 1.05;
+
+    margin: 0 0 24px;
+
+    letter-spacing: -2px;
+}
+
+.hero-description {
+    max-width: 650px;
+
+    margin:
+        0 auto 36px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: #cbd5e1;
+}
+
+
+/* HERO ACTIONS*/
+
+.hero-actions {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+}
+
+.hero-primary-button {
+    text-decoration: none;
+
+    background: #ffffff;
+
+    color: #0f172a;
+
+    padding: 14px 28px;
+
+    border-radius: 10px;
+
+    font-weight: 700;
+
+    font-size: 16px;
+}
+
+.hero-secondary-button {
+    text-decoration: none;
+
+    color: #ffffff;
+
+    padding: 14px 28px;
+
+    border-radius: 10px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.25);
+
+    font-size: 16px;
+}
+
+
+/* FEATURES*/
+.features-grid {
+    margin-top: 70px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(180px, 1fr)
+        );
+
+    gap: 16px;
+}
+
+.feature-card {
+    padding: 22px;
+
+    border-radius: 14px;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.1);
+
+    text-align: left;
+}
+
+.feature-title {
+    margin: 0 0 10px;
+
+    font-size: 18px;
+}
+
+.feature-text {
+    margin: 0;
+
+    color: #cbd5e1;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* FOOTER*/
+
+.app-footer {
+    text-align: center;
+
+    padding: 24px;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+}
+
+
+/* TABLET*/
+
+@media (max-width: 800px) {
+
+    .app-header {
+        padding:
+            22px 5%;
+    }
+
+    .app-main {
+        padding:
+            50px 5%;
+    }
+
+    .hero-title {
+        font-size:
+            clamp(40px, 9vw, 60px);
+    }
+
+    .features-grid {
+        margin-top: 55px;
+    }
+}
+
+
+/* MOBILE*/
+
+@media (max-width: 600px) {
+
+    .app-header {
+        flex-direction: column;
+
+        align-items: center;
+
+        padding:
+            20px 5%;
+    }
+
+    .header-actions {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .app-main {
+        padding:
+            40px 5%;
+    }
+
+    .hero-badge {
+        font-size: 13px;
+
+        padding:
+            7px 12px;
+    }
+
+    .hero-title {
+        font-size:
+            clamp(34px, 11vw, 50px);
+
+        letter-spacing:
+            -1.5px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+
+        line-height: 1.65;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+
+        margin-top: 45px;
+    }
+
+    .feature-card {
+        text-align: center;
+    }
+}
+
+
+/* SMALL MOBILE*/
+
+@media (max-width: 450px) {
+
+    .header-actions {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .language-switcher {
+        justify-content: center;
+    }
+
+    .header-login,
+    .header-register {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .hero-primary-button,
+    .hero-secondary-button {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: 34px;
+
+        line-height: 1.1;
+    }
+
+    .app-footer {
+        padding:
+            20px 10px;
+
+        font-size: 13px;
+    }
+}
+
+
+/* RTL*/
+
+[dir="rtl"] .feature-card {
+    text-align: right;
+}
+
+[dir="rtl"] .hero-description {
+    direction: rtl;
+}
+
+[dir="rtl"] .feature-text {
+    direction: rtl;
+}
+
+[dir="rtl"] .feature-title {
+    direction: rtl;
+}
+
+
+/* RTL MOBILE*/
+
+@media (max-width: 600px) {
+
+    [dir="rtl"] .feature-card {
+        text-align: center;
+    }
+}

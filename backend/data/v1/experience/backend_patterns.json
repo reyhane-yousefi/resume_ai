@@ -1,0 +1,36 @@
+[
+    {
+        "name": "Backend Development",
+        "category": "software",
+        "keywords": [
+            "developed",
+            "implemented",
+            "built",
+            "created",
+            "designed"
+        ],
+        "importance": 5
+    },
+    {
+        "name": "API Development",
+        "category": "backend",
+        "keywords": [
+            "rest api",
+            "fastapi",
+            "django",
+            "flask"
+        ],
+        "importance": 4
+    },
+    {
+        "name": "Database",
+        "category": "database",
+        "keywords": [
+            "postgresql",
+            "mysql",
+            "sql",
+            "redis"
+        ],
+        "importance": 3
+    }
+]

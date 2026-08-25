@@ -1,0 +1,50 @@
+[
+    {
+        "id": "intern",
+        "name": "Intern",
+        "level": 1,
+        "description": "Entry-level position focused on learning and gaining practical experience."
+    },
+    {
+        "id": "junior",
+        "name": "Junior",
+        "level": 2,
+        "description": "Professional with basic experience who can complete tasks with guidance."
+    },
+    {
+        "id": "mid_level",
+        "name": "Mid-Level",
+        "level": 3,
+        "description": "Experienced professional who can work independently and solve complex tasks."
+    },
+    {
+        "id": "senior",
+        "name": "Senior",
+        "level": 4,
+        "description": "Experienced professional who designs solutions and mentors others."
+    },
+    {
+        "id": "lead",
+        "name": "Lead",
+        "level": 5,
+        "description": "Technical leader responsible for guiding teams and technical decisions."
+    },
+    {
+        "id": "manager",
+        "name": "Manager",
+        "level": 6,
+        "description": "Professional responsible for managing people, projects and processes."
+    },
+    {
+        "id": "architect",
+        "name": "Architect",
+        "level": 7,
+        "description": "Expert responsible for high-level system design and strategic technical decisions."
+    },
+    {
+        "id": "director",
+        "name": "Director",
+        "level": 8,
+        "description": "Executive role responsible for organization-wide strategy and leadership."
+    }
+]

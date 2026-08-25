@@ -1,0 +1,20 @@
+{
+  "metrics": [
+    "%",
+    "percent",
+    "increased",
+    "reduced",
+    "saved",
+    "improved",
+    "faster",
+    "performance"
+  ],
+  "numbers": [
+    "users",
+    "customers",
+    "projects",
+    "systems",
+    "applications",
+    "teams"
+  ]
+}

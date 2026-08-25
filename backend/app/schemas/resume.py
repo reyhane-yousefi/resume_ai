@@ -1,22 +1,54 @@
-from pydantic import BaseModel
+from datetime import datetime
 
-
-class ResumeCreate(BaseModel):
-    title: str
-    summary: str | None = None
-
-
-class ResumeUpdate(BaseModel):
-    title: str | None = None
-    summary: str | None = None
+from pydantic import BaseModel, ConfigDict
 
 
 class ResumeResponse(BaseModel):
+
     id: int
-    user_id: int
+
     title: str
+
     summary: str | None = None
 
-    model_config = {
-        "from_attributes": True
-    }
+    file_path: str | None = None
+
+    job_role_id: int | None = None
+
+    created_at: datetime
+
+    updated_at: datetime
+
+    model_config = ConfigDict(
+        from_attributes=True,
+    )
+
+
+class ResumeListItem(BaseModel):
+    """
+    Resume item for history list.
+    """
+
+    id: int
+
+    title: str
+
+    summary: str | None = None
+
+    job_role_id: int | None = None
+
+    created_at: datetime
+
+    model_config = ConfigDict(
+        from_attributes=True,
+    )
+
+
+class ResumeHistoryResponse(BaseModel):
+    """
+    Response model for resume history.
+    """
+
+    items: list[ResumeListItem]
+
+    total: int

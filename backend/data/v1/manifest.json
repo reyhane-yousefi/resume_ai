@@ -1,0 +1,12 @@
+{
+    "version": "1.0",
+    "seed_order": [
+        "industries",
+        "domains",
+        "roles",
+        "specializations",
+        "skills",
+        "skill_aliases",
+        "role_skills"
+    ]
+}

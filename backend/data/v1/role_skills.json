@@ -1,0 +1,68 @@
+[
+    {
+        "role": "backend_developer",
+        "skill": "python",
+        "required": true,
+        "weight": 1.0
+    },
+    {
+        "role": "backend_developer",
+        "skill": "fastapi",
+        "required": true,
+        "weight": 0.95
+    },
+    {
+        "role": "backend_developer",
+        "skill": "postgresql",
+        "required": true,
+        "weight": 0.95
+    },
+    {
+        "role": "backend_developer",
+        "skill": "docker",
+        "required": true,
+        "weight": 0.90
+    },
+    {
+        "role": "backend_developer",
+        "skill": "git",
+        "required": true,
+        "weight": 0.90
+    },
+    {
+        "role": "backend_developer",
+        "skill": "rest_api",
+        "required": true,
+        "weight": 0.90
+    },
+    {
+        "role": "backend_developer",
+        "skill": "sql",
+        "required": true,
+        "weight": 0.85
+    },
+    {
+        "role": "backend_developer",
+        "skill": "linux",
+        "required": false,
+        "weight": 0.75
+    },
+    {
+        "role": "backend_developer",
+        "skill": "redis",
+        "required": false,
+        "weight": 0.70
+    },
+    {
+        "role": "backend_developer",
+        "skill": "microservices",
+        "required": false,
+        "weight": 0.70
+    },
+    {
+        "role": "backend_developer",
+        "skill": "kubernetes",
+        "required": false,
+        "weight": 0.65
+    }
+]

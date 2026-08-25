@@ -1,0 +1,57 @@
+{
+  "general": [
+    "built",
+    "developed",
+    "created",
+    "implemented",
+    "designed",
+    "improved",
+    "optimized",
+    "managed",
+    "maintained",
+    "integrated",
+    "configured",
+    "deployed",
+    "tested",
+    "analyzed",
+    "automated"
+  ],
+  "software": [
+    "developed",
+    "implemented",
+    "architected",
+    "refactored",
+    "debugged",
+    "integrated",
+    "deployed",
+    "optimized",
+    "scaled",
+    "maintained"
+  ],
+  "engineering": [
+    "designed",
+    "modeled",
+    "simulated",
+    "tested",
+    "manufactured",
+    "analyzed",
+    "improved"
+  ],
+  "business": [
+    "managed",
+    "led",
+    "increased",
+    "generated",
+    "optimized",
+    "negotiated",
+    "analyzed"
+  ],
+  "healthcare": [
+    "diagnosed",
+    "treated",
+    "assisted",
+    "evaluated",
+    "performed",
+    "managed"
+  ]
+}

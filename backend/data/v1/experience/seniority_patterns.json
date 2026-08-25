@@ -1,0 +1,24 @@
+{
+  "junior": [
+    "junior",
+    "intern",
+    "trainee",
+    "entry level",
+    "graduate",
+    "assistant"
+  ],
+  "mid": [
+    "mid level",
+    "engineer",
+    "developer",
+    "specialist",
+    "analyst"
+  ],
+  "senior": [
+    "senior",
+    "lead",
+    "principal",
+    "architect",
+    "manager"
+  ]
+}
